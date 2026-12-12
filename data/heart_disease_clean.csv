@@ -1,0 +1,865 @@
+age,sex,dataset,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,thal,target,chol_missing,age_group,max_hr_pct,chol_level,bp_level,has_st_depression,is_asymptomatic,risk_factor_count,exercise_abnormal_count
+63,Male,Cleveland,typical angina,145.0,233.0,1,lv hypertrophy,150.0,0,2.3,downsloping,fixed defect,0,0,55-64,95.5,borderline,stage 2,1,0,4,1
+67,Male,Cleveland,asymptomatic,160.0,286.0,0,lv hypertrophy,108.0,1,1.5,flat,normal,1,0,65+,70.6,high,stage 2,1,1,4,3
+67,Male,Cleveland,asymptomatic,120.0,229.0,0,lv hypertrophy,129.0,1,2.6,flat,reversible defect,1,0,65+,84.3,borderline,elevated,1,1,2,3
+37,Male,Cleveland,non-anginal,130.0,250.0,0,normal,187.0,0,3.5,downsloping,normal,0,0,<45,102.2,high,stage 1,1,0,2,1
+41,Female,Cleveland,atypical angina,130.0,204.0,0,lv hypertrophy,172.0,0,1.4,upsloping,normal,0,0,<45,96.1,borderline,stage 1,1,0,0,1
+56,Male,Cleveland,atypical angina,120.0,236.0,0,normal,178.0,0,0.8,upsloping,normal,0,0,55-64,108.5,borderline,elevated,1,0,2,1
+62,Female,Cleveland,asymptomatic,140.0,268.0,0,lv hypertrophy,160.0,0,3.6,downsloping,normal,1,0,55-64,101.3,high,stage 2,1,1,3,1
+57,Female,Cleveland,asymptomatic,120.0,354.0,0,normal,163.0,1,0.6,upsloping,normal,0,0,55-64,100.0,high,elevated,1,1,2,2
+63,Male,Cleveland,asymptomatic,130.0,254.0,0,lv hypertrophy,147.0,0,1.4,flat,reversible defect,1,0,55-64,93.6,high,stage 1,1,1,3,1
+53,Male,Cleveland,asymptomatic,140.0,203.0,1,lv hypertrophy,155.0,1,3.1,downsloping,reversible defect,1,0,45-54,92.8,borderline,stage 2,1,1,3,2
+57,Male,Cleveland,asymptomatic,140.0,192.0,0,normal,148.0,0,0.4,flat,fixed defect,0,0,55-64,90.8,desirable,stage 2,1,1,3,1
+56,Female,Cleveland,atypical angina,140.0,294.0,0,lv hypertrophy,153.0,0,1.3,flat,normal,0,0,55-64,93.3,high,stage 2,1,0,3,1
+56,Male,Cleveland,non-anginal,130.0,256.0,1,lv hypertrophy,142.0,1,0.6,flat,fixed defect,1,0,55-64,86.6,high,stage 1,1,0,4,2
+44,Male,Cleveland,atypical angina,120.0,263.0,0,normal,173.0,0,0.0,upsloping,reversible defect,0,0,<45,98.3,high,elevated,0,0,2,0
+52,Male,Cleveland,non-anginal,172.0,199.0,1,normal,162.0,0,0.5,upsloping,reversible defect,0,0,45-54,96.4,desirable,stage 2,1,0,3,1
+57,Male,Cleveland,non-anginal,150.0,168.0,0,normal,174.0,0,1.6,upsloping,normal,0,0,55-64,106.7,desirable,stage 2,1,0,3,1
+48,Male,Cleveland,atypical angina,110.0,229.0,0,normal,168.0,0,1.0,downsloping,reversible defect,1,0,45-54,97.7,borderline,normal,1,0,1,1
+54,Male,Cleveland,asymptomatic,140.0,239.0,0,normal,160.0,0,1.2,upsloping,normal,0,0,45-54,96.4,borderline,stage 2,1,1,2,1
+48,Female,Cleveland,non-anginal,130.0,275.0,0,normal,139.0,0,0.2,upsloping,normal,0,0,45-54,80.8,high,stage 1,1,0,1,2
+49,Male,Cleveland,atypical angina,130.0,266.0,0,normal,171.0,0,0.6,upsloping,normal,0,0,45-54,100.0,high,stage 1,1,0,2,1
+64,Male,Cleveland,typical angina,110.0,211.0,0,lv hypertrophy,144.0,1,1.8,flat,normal,0,0,55-64,92.3,borderline,normal,1,0,2,2
+58,Female,Cleveland,typical angina,150.0,283.0,1,lv hypertrophy,162.0,0,1.0,upsloping,normal,0,0,55-64,100.0,high,stage 2,1,0,4,1
+58,Male,Cleveland,atypical angina,120.0,284.0,0,lv hypertrophy,160.0,0,1.8,flat,normal,1,0,55-64,98.8,high,elevated,1,0,3,1
+58,Male,Cleveland,non-anginal,132.0,224.0,0,lv hypertrophy,173.0,0,3.2,upsloping,reversible defect,1,0,55-64,106.8,borderline,stage 1,1,0,2,1
+60,Male,Cleveland,asymptomatic,130.0,206.0,0,lv hypertrophy,132.0,1,2.4,flat,reversible defect,1,0,55-64,82.5,borderline,stage 1,1,1,2,3
+50,Female,Cleveland,non-anginal,120.0,219.0,0,normal,158.0,0,1.6,flat,normal,0,0,45-54,92.9,borderline,elevated,1,0,0,1
+58,Female,Cleveland,non-anginal,120.0,340.0,0,normal,172.0,0,0.0,upsloping,normal,0,0,55-64,106.2,high,elevated,0,0,2,0
+66,Female,Cleveland,typical angina,150.0,226.0,0,normal,114.0,0,2.6,downsloping,normal,0,0,65+,74.0,borderline,stage 2,1,0,2,2
+43,Male,Cleveland,asymptomatic,150.0,247.0,0,normal,171.0,0,1.5,upsloping,normal,0,0,<45,96.6,high,stage 2,1,1,3,1
+40,Male,Cleveland,asymptomatic,110.0,167.0,0,lv hypertrophy,114.0,1,2.0,flat,reversible defect,1,0,<45,63.3,desirable,normal,1,1,1,3
+69,Female,Cleveland,typical angina,140.0,239.0,0,normal,151.0,0,1.8,upsloping,normal,0,0,65+,100.0,borderline,stage 2,1,0,2,1
+60,Male,Cleveland,asymptomatic,117.0,230.0,1,normal,160.0,1,1.4,upsloping,reversible defect,1,0,55-64,100.0,borderline,normal,1,1,3,2
+64,Male,Cleveland,non-anginal,140.0,335.0,0,normal,158.0,0,0.0,upsloping,normal,1,0,55-64,101.3,high,stage 2,0,0,4,0
+59,Male,Cleveland,asymptomatic,135.0,234.0,0,normal,161.0,0,0.5,flat,reversible defect,0,0,55-64,100.0,borderline,stage 1,1,1,2,1
+44,Male,Cleveland,non-anginal,130.0,233.0,0,normal,179.0,1,0.4,upsloping,normal,0,0,<45,101.7,borderline,stage 1,1,0,1,2
+42,Male,Cleveland,asymptomatic,140.0,226.0,0,normal,178.0,0,0.0,upsloping,normal,0,0,<45,100.0,borderline,stage 2,0,1,2,0
+43,Male,Cleveland,asymptomatic,120.0,177.0,0,lv hypertrophy,120.0,1,2.5,flat,reversible defect,1,0,<45,67.8,desirable,elevated,1,1,1,3
+57,Male,Cleveland,asymptomatic,150.0,276.0,0,lv hypertrophy,112.0,1,0.6,flat,fixed defect,1,0,55-64,68.7,high,stage 2,1,1,4,3
+55,Male,Cleveland,asymptomatic,132.0,353.0,0,normal,132.0,1,1.2,flat,reversible defect,1,0,55-64,80.0,high,stage 1,1,1,3,3
+61,Male,Cleveland,non-anginal,150.0,243.0,1,normal,137.0,1,1.0,flat,normal,0,0,55-64,86.2,high,stage 2,1,0,5,2
+65,Female,Cleveland,asymptomatic,150.0,225.0,0,lv hypertrophy,114.0,0,1.0,flat,reversible defect,1,0,65+,73.5,borderline,stage 2,1,1,2,2
+40,Male,Cleveland,typical angina,140.0,199.0,0,normal,178.0,1,1.4,upsloping,reversible defect,0,0,<45,98.9,desirable,stage 2,1,0,2,2
+71,Female,Cleveland,atypical angina,160.0,302.0,0,normal,162.0,0,0.4,upsloping,normal,0,0,65+,108.7,high,stage 2,1,0,3,1
+59,Male,Cleveland,non-anginal,150.0,212.0,1,normal,157.0,0,1.6,upsloping,normal,0,0,55-64,97.5,borderline,stage 2,1,0,4,1
+61,Female,Cleveland,asymptomatic,130.0,330.0,0,lv hypertrophy,169.0,0,0.0,upsloping,normal,1,0,55-64,106.3,high,stage 1,0,1,2,0
+58,Male,Cleveland,non-anginal,112.0,230.0,0,lv hypertrophy,165.0,0,2.5,flat,reversible defect,1,0,55-64,101.9,borderline,normal,1,0,2,1
+51,Male,Cleveland,non-anginal,110.0,175.0,0,normal,123.0,0,0.6,upsloping,normal,0,0,45-54,72.8,desirable,normal,1,0,1,2
+50,Male,Cleveland,asymptomatic,150.0,243.0,0,lv hypertrophy,128.0,0,2.6,flat,reversible defect,1,0,45-54,75.3,high,stage 2,1,1,3,2
+65,Female,Cleveland,non-anginal,140.0,417.0,1,lv hypertrophy,157.0,0,0.8,upsloping,normal,0,0,65+,101.3,high,stage 2,1,0,4,1
+53,Male,Cleveland,non-anginal,130.0,197.0,1,lv hypertrophy,152.0,0,1.2,downsloping,normal,0,0,45-54,91.0,desirable,stage 1,1,0,2,1
+41,Female,Cleveland,atypical angina,105.0,198.0,0,normal,168.0,0,0.0,upsloping,normal,0,0,<45,93.9,desirable,normal,0,0,0,0
+65,Male,Cleveland,asymptomatic,120.0,177.0,0,normal,140.0,0,0.4,upsloping,reversible defect,0,0,65+,90.3,desirable,elevated,1,1,2,1
+44,Male,Cleveland,asymptomatic,112.0,290.0,0,lv hypertrophy,153.0,0,0.0,upsloping,normal,1,0,<45,86.9,high,normal,0,1,2,0
+44,Male,Cleveland,atypical angina,130.0,219.0,0,lv hypertrophy,188.0,0,0.0,upsloping,normal,0,0,<45,106.8,borderline,stage 1,0,0,1,0
+60,Male,Cleveland,asymptomatic,130.0,253.0,0,normal,144.0,1,1.4,upsloping,reversible defect,1,0,55-64,90.0,high,stage 1,1,1,3,2
+54,Male,Cleveland,asymptomatic,124.0,266.0,0,lv hypertrophy,109.0,1,2.2,flat,reversible defect,1,0,45-54,65.7,high,elevated,1,1,2,3
+50,Male,Cleveland,non-anginal,140.0,233.0,0,normal,163.0,0,0.6,flat,reversible defect,1,0,45-54,95.9,borderline,stage 2,1,0,2,1
+41,Male,Cleveland,asymptomatic,110.0,172.0,0,lv hypertrophy,158.0,0,0.0,upsloping,reversible defect,1,0,<45,88.3,desirable,normal,0,1,1,0
+54,Male,Cleveland,non-anginal,125.0,273.0,0,lv hypertrophy,152.0,0,0.5,downsloping,normal,0,0,45-54,91.6,high,elevated,1,0,2,1
+51,Male,Cleveland,typical angina,125.0,213.0,0,lv hypertrophy,125.0,1,1.4,upsloping,normal,0,0,45-54,74.0,borderline,elevated,1,0,1,3
+51,Female,Cleveland,asymptomatic,130.0,305.0,0,normal,142.0,1,1.2,flat,reversible defect,1,0,45-54,84.0,high,stage 1,1,1,1,3
+46,Female,Cleveland,non-anginal,142.0,177.0,0,lv hypertrophy,160.0,1,1.4,downsloping,normal,0,0,45-54,92.0,desirable,stage 2,1,0,1,2
+58,Male,Cleveland,asymptomatic,128.0,216.0,0,lv hypertrophy,131.0,1,2.2,flat,reversible defect,1,0,55-64,80.9,borderline,elevated,1,1,2,3
+54,Female,Cleveland,non-anginal,135.0,304.0,1,normal,170.0,0,0.0,upsloping,normal,0,0,45-54,102.4,high,stage 1,0,0,2,0
+54,Male,Cleveland,asymptomatic,120.0,188.0,0,normal,113.0,0,1.4,flat,reversible defect,1,0,45-54,68.1,desirable,elevated,1,1,1,2
+60,Male,Cleveland,asymptomatic,145.0,282.0,0,lv hypertrophy,142.0,1,2.8,flat,reversible defect,1,0,55-64,88.8,high,stage 2,1,1,4,2
+60,Male,Cleveland,non-anginal,140.0,185.0,0,lv hypertrophy,155.0,0,3.0,flat,normal,1,0,55-64,96.9,desirable,stage 2,1,0,3,1
+54,Male,Cleveland,non-anginal,150.0,232.0,0,lv hypertrophy,165.0,0,1.6,upsloping,reversible defect,0,0,45-54,99.4,borderline,stage 2,1,0,2,1
+59,Male,Cleveland,asymptomatic,170.0,326.0,0,lv hypertrophy,140.0,1,3.4,downsloping,reversible defect,1,0,55-64,87.0,high,stage 2,1,1,4,2
+46,Male,Cleveland,non-anginal,150.0,231.0,0,normal,147.0,0,3.6,flat,normal,1,0,45-54,84.5,borderline,stage 2,1,0,2,2
+65,Female,Cleveland,non-anginal,155.0,269.0,0,normal,148.0,0,0.8,upsloping,normal,0,0,65+,95.5,high,stage 2,1,0,3,1
+67,Male,Cleveland,asymptomatic,125.0,254.0,1,normal,163.0,0,0.2,flat,reversible defect,1,0,65+,106.5,high,elevated,1,1,4,1
+62,Male,Cleveland,asymptomatic,120.0,267.0,0,normal,99.0,1,1.8,flat,reversible defect,1,0,55-64,62.7,high,elevated,1,1,3,3
+65,Male,Cleveland,asymptomatic,110.0,248.0,0,lv hypertrophy,158.0,0,0.6,upsloping,fixed defect,1,0,65+,101.9,high,normal,1,1,3,1
+44,Male,Cleveland,asymptomatic,110.0,197.0,0,lv hypertrophy,177.0,0,0.0,upsloping,normal,1,0,<45,100.6,desirable,normal,0,1,1,0
+65,Female,Cleveland,non-anginal,160.0,360.0,0,lv hypertrophy,151.0,0,0.8,upsloping,normal,0,0,65+,97.4,high,stage 2,1,0,3,1
+60,Male,Cleveland,asymptomatic,125.0,258.0,0,lv hypertrophy,141.0,1,2.8,flat,reversible defect,1,0,55-64,88.1,high,elevated,1,1,3,2
+51,Female,Cleveland,non-anginal,140.0,308.0,0,lv hypertrophy,142.0,0,1.5,upsloping,normal,0,0,45-54,84.0,high,stage 2,1,0,2,2
+48,Male,Cleveland,atypical angina,130.0,245.0,0,lv hypertrophy,180.0,0,0.2,flat,normal,0,0,45-54,104.7,high,stage 1,1,0,2,1
+58,Male,Cleveland,asymptomatic,150.0,270.0,0,lv hypertrophy,111.0,1,0.8,upsloping,reversible defect,1,0,55-64,68.5,high,stage 2,1,1,4,3
+45,Male,Cleveland,asymptomatic,104.0,208.0,0,lv hypertrophy,148.0,1,3.0,flat,normal,0,0,45-54,84.6,borderline,normal,1,1,1,3
+53,Female,Cleveland,asymptomatic,130.0,264.0,0,lv hypertrophy,143.0,0,0.4,flat,normal,0,0,45-54,85.6,high,stage 1,1,1,1,1
+39,Male,Cleveland,non-anginal,140.0,321.0,0,lv hypertrophy,182.0,0,0.0,upsloping,normal,0,0,<45,100.6,high,stage 2,0,0,3,0
+68,Male,Cleveland,non-anginal,180.0,274.0,1,lv hypertrophy,150.0,1,1.6,flat,reversible defect,1,0,65+,98.7,high,stage 2,1,0,5,2
+52,Male,Cleveland,atypical angina,120.0,325.0,0,normal,172.0,0,0.2,upsloping,normal,0,0,45-54,102.4,high,elevated,1,0,2,1
+44,Male,Cleveland,non-anginal,140.0,235.0,0,lv hypertrophy,180.0,0,0.0,upsloping,normal,0,0,<45,102.3,borderline,stage 2,0,0,2,0
+47,Male,Cleveland,non-anginal,138.0,257.0,0,lv hypertrophy,156.0,0,0.0,upsloping,normal,0,0,45-54,90.2,high,stage 1,0,0,2,0
+53,Female,Cleveland,non-anginal,128.0,216.0,0,lv hypertrophy,115.0,0,0.0,upsloping,unknown,0,0,45-54,68.9,borderline,elevated,0,0,0,1
+53,Female,Cleveland,asymptomatic,138.0,234.0,0,lv hypertrophy,160.0,0,0.0,upsloping,normal,0,0,45-54,95.8,borderline,stage 1,0,1,0,0
+51,Female,Cleveland,non-anginal,130.0,256.0,0,lv hypertrophy,149.0,0,0.5,upsloping,normal,0,0,45-54,88.2,high,stage 1,1,0,1,1
+66,Male,Cleveland,asymptomatic,120.0,302.0,0,lv hypertrophy,151.0,0,0.4,flat,normal,0,0,65+,98.1,high,elevated,1,1,3,1
+62,Female,Cleveland,asymptomatic,160.0,164.0,0,lv hypertrophy,145.0,0,6.2,downsloping,reversible defect,1,0,55-64,91.8,desirable,stage 2,1,1,2,1
+62,Male,Cleveland,non-anginal,130.0,231.0,0,normal,146.0,0,1.8,flat,reversible defect,0,0,55-64,92.4,borderline,stage 1,1,0,2,1
+44,Female,Cleveland,non-anginal,108.0,141.0,0,normal,175.0,0,0.6,flat,normal,0,0,<45,99.4,desirable,normal,1,0,0,1
+63,Female,Cleveland,non-anginal,135.0,252.0,0,lv hypertrophy,172.0,0,0.0,upsloping,normal,0,0,55-64,109.6,high,stage 1,0,0,2,0
+52,Male,Cleveland,asymptomatic,128.0,255.0,0,normal,161.0,1,0.0,upsloping,reversible defect,1,0,45-54,95.8,high,elevated,0,1,2,1
+59,Male,Cleveland,asymptomatic,110.0,239.0,0,lv hypertrophy,142.0,1,1.2,flat,reversible defect,1,0,55-64,88.2,borderline,normal,1,1,2,2
+60,Female,Cleveland,asymptomatic,150.0,258.0,0,lv hypertrophy,157.0,0,2.6,flat,reversible defect,1,0,55-64,98.1,high,stage 2,1,1,3,1
+52,Male,Cleveland,atypical angina,134.0,201.0,0,normal,158.0,0,0.8,upsloping,normal,0,0,45-54,94.0,borderline,stage 1,1,0,1,1
+48,Male,Cleveland,asymptomatic,122.0,222.0,0,lv hypertrophy,186.0,0,0.0,upsloping,normal,0,0,45-54,108.1,borderline,elevated,0,1,1,0
+45,Male,Cleveland,asymptomatic,115.0,260.0,0,lv hypertrophy,185.0,0,0.0,upsloping,normal,0,0,45-54,105.7,high,normal,0,1,2,0
+34,Male,Cleveland,typical angina,118.0,182.0,0,lv hypertrophy,174.0,0,0.0,upsloping,normal,0,0,<45,93.5,desirable,normal,0,0,1,0
+57,Female,Cleveland,asymptomatic,128.0,303.0,0,lv hypertrophy,159.0,0,0.0,upsloping,normal,0,0,55-64,97.5,high,elevated,0,1,2,0
+71,Female,Cleveland,non-anginal,110.0,265.0,1,lv hypertrophy,130.0,0,0.0,upsloping,normal,0,0,65+,87.2,high,normal,0,0,3,0
+49,Male,Cleveland,non-anginal,120.0,188.0,0,normal,139.0,0,2.0,flat,reversible defect,1,0,45-54,81.3,desirable,elevated,1,0,1,2
+54,Male,Cleveland,atypical angina,108.0,309.0,0,normal,156.0,0,0.0,upsloping,reversible defect,0,0,45-54,94.0,high,normal,0,0,2,0
+59,Male,Cleveland,asymptomatic,140.0,177.0,0,normal,162.0,1,0.0,upsloping,reversible defect,1,0,55-64,100.6,desirable,stage 2,0,1,3,1
+57,Male,Cleveland,non-anginal,128.0,229.0,0,lv hypertrophy,150.0,0,0.4,flat,reversible defect,1,0,55-64,92.0,borderline,elevated,1,0,2,1
+61,Male,Cleveland,asymptomatic,120.0,260.0,0,normal,140.0,1,3.6,flat,reversible defect,1,0,55-64,88.1,high,elevated,1,1,3,2
+39,Male,Cleveland,asymptomatic,118.0,219.0,0,normal,140.0,0,1.2,flat,reversible defect,1,0,<45,77.3,borderline,normal,1,1,1,2
+61,Female,Cleveland,asymptomatic,145.0,307.0,0,lv hypertrophy,146.0,1,1.0,flat,reversible defect,1,0,55-64,91.8,high,stage 2,1,1,3,2
+56,Male,Cleveland,asymptomatic,125.0,249.0,1,lv hypertrophy,144.0,1,1.2,flat,normal,1,0,55-64,87.8,high,elevated,1,1,4,2
+52,Male,Cleveland,typical angina,118.0,186.0,0,lv hypertrophy,190.0,0,0.0,flat,fixed defect,0,0,45-54,113.1,desirable,normal,0,0,1,0
+43,Female,Cleveland,asymptomatic,132.0,341.0,1,lv hypertrophy,136.0,1,3.0,flat,reversible defect,1,0,<45,76.8,high,stage 1,1,1,2,3
+62,Female,Cleveland,non-anginal,130.0,263.0,0,normal,97.0,0,1.2,flat,reversible defect,1,0,55-64,61.4,high,stage 1,1,0,2,2
+41,Male,Cleveland,atypical angina,135.0,203.0,0,normal,132.0,0,0.0,flat,fixed defect,0,0,<45,73.7,borderline,stage 1,0,0,1,1
+58,Male,Cleveland,non-anginal,140.0,211.0,1,lv hypertrophy,165.0,0,0.0,upsloping,normal,0,0,55-64,101.9,borderline,stage 2,0,0,4,0
+35,Female,Cleveland,asymptomatic,138.0,183.0,0,normal,182.0,0,1.4,upsloping,normal,0,0,<45,98.4,desirable,stage 1,1,1,0,1
+63,Male,Cleveland,asymptomatic,130.0,330.0,1,lv hypertrophy,132.0,1,1.8,upsloping,reversible defect,1,0,55-64,84.1,high,stage 1,1,1,4,3
+65,Male,Cleveland,asymptomatic,135.0,254.0,0,lv hypertrophy,127.0,0,2.8,flat,reversible defect,1,0,65+,81.9,high,stage 1,1,1,3,2
+48,Male,Cleveland,asymptomatic,130.0,256.0,1,lv hypertrophy,150.0,1,0.0,upsloping,reversible defect,1,0,45-54,87.2,high,stage 1,0,1,3,1
+63,Female,Cleveland,asymptomatic,150.0,407.0,0,lv hypertrophy,154.0,0,4.0,flat,reversible defect,1,0,55-64,98.1,high,stage 2,1,1,3,1
+51,Male,Cleveland,non-anginal,100.0,222.0,0,normal,143.0,1,1.2,flat,normal,0,0,45-54,84.6,borderline,normal,1,0,1,3
+55,Male,Cleveland,asymptomatic,140.0,217.0,0,normal,111.0,1,5.6,downsloping,reversible defect,1,0,55-64,67.3,borderline,stage 2,1,1,3,3
+65,Male,Cleveland,typical angina,138.0,282.0,1,lv hypertrophy,174.0,0,1.4,flat,normal,1,0,65+,112.3,high,stage 1,1,0,4,1
+45,Female,Cleveland,atypical angina,130.0,234.0,0,lv hypertrophy,175.0,0,0.6,flat,normal,0,0,45-54,100.0,borderline,stage 1,1,0,0,1
+56,Female,Cleveland,asymptomatic,200.0,288.0,1,lv hypertrophy,133.0,1,4.0,downsloping,reversible defect,1,0,55-64,81.1,high,stage 2,1,1,4,3
+54,Male,Cleveland,asymptomatic,110.0,239.0,0,normal,126.0,1,2.8,flat,reversible defect,1,0,45-54,75.9,borderline,normal,1,1,1,3
+44,Male,Cleveland,atypical angina,120.0,220.0,0,normal,170.0,0,0.0,upsloping,normal,0,0,<45,96.6,borderline,elevated,0,0,1,0
+62,Female,Cleveland,asymptomatic,124.0,209.0,0,normal,163.0,0,0.0,upsloping,normal,0,0,55-64,103.2,borderline,elevated,0,1,1,0
+54,Male,Cleveland,non-anginal,120.0,258.0,0,lv hypertrophy,147.0,0,0.4,flat,reversible defect,0,0,45-54,88.6,high,elevated,1,0,2,1
+51,Male,Cleveland,non-anginal,94.0,227.0,0,normal,154.0,1,0.0,upsloping,reversible defect,0,0,45-54,91.1,borderline,normal,0,0,1,1
+29,Male,Cleveland,atypical angina,130.0,204.0,0,lv hypertrophy,202.0,0,0.0,upsloping,normal,0,0,<45,105.8,borderline,stage 1,0,0,1,0
+51,Male,Cleveland,asymptomatic,140.0,261.0,0,lv hypertrophy,186.0,1,0.0,upsloping,normal,0,0,45-54,110.1,high,stage 2,0,1,3,1
+43,Female,Cleveland,non-anginal,122.0,213.0,0,normal,165.0,0,0.2,flat,normal,0,0,<45,93.2,borderline,elevated,1,0,0,1
+55,Female,Cleveland,atypical angina,135.0,250.0,0,lv hypertrophy,161.0,0,1.4,flat,normal,0,0,55-64,97.6,high,stage 1,1,0,2,1
+70,Male,Cleveland,asymptomatic,145.0,174.0,0,normal,125.0,1,2.6,downsloping,reversible defect,1,0,65+,83.3,desirable,stage 2,1,1,3,3
+62,Male,Cleveland,atypical angina,120.0,281.0,0,lv hypertrophy,103.0,0,1.4,flat,reversible defect,1,0,55-64,65.2,high,elevated,1,0,3,2
+35,Male,Cleveland,asymptomatic,120.0,198.0,0,normal,130.0,1,1.6,flat,reversible defect,1,0,<45,70.3,desirable,elevated,1,1,1,3
+51,Male,Cleveland,non-anginal,125.0,245.0,1,lv hypertrophy,166.0,0,2.4,flat,normal,0,0,45-54,98.2,high,elevated,1,0,3,1
+59,Male,Cleveland,atypical angina,140.0,221.0,0,normal,164.0,1,0.0,upsloping,normal,0,0,55-64,101.9,borderline,stage 2,0,0,3,1
+59,Male,Cleveland,typical angina,170.0,288.0,0,lv hypertrophy,159.0,0,0.2,flat,reversible defect,1,0,55-64,98.8,high,stage 2,1,0,4,1
+52,Male,Cleveland,atypical angina,128.0,205.0,1,normal,184.0,0,0.0,upsloping,normal,0,0,45-54,109.5,borderline,elevated,0,0,2,0
+64,Male,Cleveland,non-anginal,125.0,309.0,0,normal,131.0,1,1.8,flat,reversible defect,1,0,55-64,84.0,high,elevated,1,0,3,3
+58,Male,Cleveland,non-anginal,105.0,240.0,0,lv hypertrophy,154.0,1,0.6,flat,reversible defect,0,0,55-64,95.1,high,normal,1,0,3,2
+47,Male,Cleveland,non-anginal,108.0,243.0,0,normal,152.0,0,0.0,upsloping,normal,1,0,45-54,87.9,high,normal,0,0,2,0
+57,Male,Cleveland,asymptomatic,165.0,289.0,1,lv hypertrophy,124.0,0,1.0,flat,reversible defect,1,0,55-64,76.1,high,stage 2,1,1,5,2
+41,Male,Cleveland,non-anginal,112.0,250.0,0,normal,179.0,0,0.0,upsloping,normal,0,0,<45,100.0,high,normal,0,0,2,0
+45,Male,Cleveland,atypical angina,128.0,308.0,0,lv hypertrophy,170.0,0,0.0,upsloping,normal,0,0,45-54,97.1,high,elevated,0,0,2,0
+60,Female,Cleveland,non-anginal,102.0,318.0,0,normal,160.0,0,0.0,upsloping,normal,0,0,55-64,100.0,high,normal,0,0,2,0
+52,Male,Cleveland,typical angina,152.0,298.0,1,normal,178.0,0,1.2,flat,reversible defect,0,0,45-54,106.0,high,stage 2,1,0,4,1
+42,Female,Cleveland,asymptomatic,102.0,265.0,0,lv hypertrophy,122.0,0,0.6,flat,normal,0,0,<45,68.5,high,normal,1,1,1,2
+67,Female,Cleveland,non-anginal,115.0,564.0,0,lv hypertrophy,160.0,0,1.6,flat,reversible defect,0,0,65+,104.6,high,normal,1,0,2,1
+55,Male,Cleveland,asymptomatic,160.0,289.0,0,lv hypertrophy,145.0,1,0.8,flat,reversible defect,1,0,55-64,87.9,high,stage 2,1,1,4,2
+64,Male,Cleveland,asymptomatic,120.0,246.0,0,lv hypertrophy,96.0,1,2.2,downsloping,normal,1,0,55-64,61.5,high,elevated,1,1,3,3
+70,Male,Cleveland,asymptomatic,130.0,322.0,0,lv hypertrophy,109.0,0,2.4,flat,normal,1,0,65+,72.7,high,stage 1,1,1,3,2
+51,Male,Cleveland,asymptomatic,140.0,299.0,0,normal,173.0,1,1.6,upsloping,reversible defect,1,0,45-54,102.4,high,stage 2,1,1,3,2
+58,Male,Cleveland,asymptomatic,125.0,300.0,0,lv hypertrophy,171.0,0,0.0,upsloping,reversible defect,1,0,55-64,105.6,high,elevated,0,1,3,0
+60,Male,Cleveland,asymptomatic,140.0,293.0,0,lv hypertrophy,170.0,0,1.2,flat,reversible defect,1,0,55-64,106.2,high,stage 2,1,1,4,1
+68,Male,Cleveland,non-anginal,118.0,277.0,0,normal,151.0,0,1.0,upsloping,reversible defect,0,0,65+,99.3,high,normal,1,0,3,1
+46,Male,Cleveland,atypical angina,101.0,197.0,1,normal,156.0,0,0.0,upsloping,reversible defect,0,0,45-54,89.7,desirable,normal,0,0,2,0
+77,Male,Cleveland,asymptomatic,125.0,304.0,0,lv hypertrophy,162.0,1,0.0,upsloping,normal,1,0,65+,113.3,high,elevated,0,1,3,1
+54,Female,Cleveland,non-anginal,110.0,214.0,0,normal,158.0,0,1.6,flat,normal,0,0,45-54,95.2,borderline,normal,1,0,0,1
+58,Female,Cleveland,asymptomatic,100.0,248.0,0,lv hypertrophy,122.0,0,1.0,flat,normal,0,0,55-64,75.3,high,normal,1,1,2,2
+48,Male,Cleveland,non-anginal,124.0,255.0,1,normal,175.0,0,0.0,upsloping,normal,0,0,45-54,101.7,high,elevated,0,0,3,0
+57,Male,Cleveland,asymptomatic,132.0,207.0,0,normal,168.0,1,0.0,upsloping,reversible defect,0,0,55-64,103.1,borderline,stage 1,0,1,2,1
+52,Male,Cleveland,non-anginal,138.0,223.0,0,normal,169.0,0,0.0,upsloping,normal,0,0,45-54,100.6,borderline,stage 1,0,0,1,0
+54,Female,Cleveland,atypical angina,132.0,288.0,1,lv hypertrophy,159.0,1,0.0,upsloping,normal,0,0,45-54,95.8,high,stage 1,0,0,2,1
+35,Male,Cleveland,asymptomatic,126.0,282.0,0,lv hypertrophy,156.0,1,0.0,upsloping,reversible defect,1,0,<45,84.3,high,elevated,0,1,2,2
+45,Female,Cleveland,atypical angina,112.0,160.0,0,normal,138.0,0,0.0,flat,normal,0,0,45-54,78.9,desirable,normal,0,0,0,1
+70,Male,Cleveland,non-anginal,160.0,269.0,0,normal,112.0,1,2.9,flat,reversible defect,1,0,65+,74.7,high,stage 2,1,0,4,3
+53,Male,Cleveland,asymptomatic,142.0,226.0,0,lv hypertrophy,111.0,1,0.0,upsloping,reversible defect,0,0,45-54,66.5,borderline,stage 2,0,1,2,2
+59,Female,Cleveland,asymptomatic,174.0,249.0,0,normal,143.0,1,0.0,flat,normal,1,0,55-64,88.8,high,stage 2,0,1,3,1
+62,Female,Cleveland,asymptomatic,140.0,394.0,0,lv hypertrophy,157.0,0,1.2,flat,normal,0,0,55-64,99.4,high,stage 2,1,1,3,1
+64,Male,Cleveland,asymptomatic,145.0,212.0,0,lv hypertrophy,132.0,0,2.0,flat,fixed defect,1,0,55-64,84.6,borderline,stage 2,1,1,3,2
+57,Male,Cleveland,asymptomatic,152.0,274.0,0,normal,88.0,1,1.2,flat,reversible defect,1,0,55-64,54.0,high,stage 2,1,1,4,3
+52,Male,Cleveland,asymptomatic,108.0,233.0,1,normal,147.0,0,0.1,upsloping,reversible defect,0,0,45-54,87.5,borderline,normal,1,1,2,1
+56,Male,Cleveland,asymptomatic,132.0,184.0,0,lv hypertrophy,105.0,1,2.1,flat,fixed defect,1,0,55-64,64.0,desirable,stage 1,1,1,2,3
+43,Male,Cleveland,non-anginal,130.0,315.0,0,normal,162.0,0,1.9,upsloping,normal,0,0,<45,91.5,high,stage 1,1,0,2,1
+53,Male,Cleveland,non-anginal,130.0,246.0,1,lv hypertrophy,173.0,0,0.0,upsloping,normal,0,0,45-54,103.6,high,stage 1,0,0,3,0
+48,Male,Cleveland,asymptomatic,124.0,274.0,0,lv hypertrophy,166.0,0,0.5,flat,reversible defect,1,0,45-54,96.5,high,elevated,1,1,2,1
+56,Female,Cleveland,asymptomatic,134.0,409.0,0,lv hypertrophy,150.0,1,1.9,flat,reversible defect,1,0,55-64,91.5,high,stage 1,1,1,2,2
+42,Male,Cleveland,typical angina,148.0,244.0,0,lv hypertrophy,178.0,0,0.8,upsloping,normal,0,0,<45,100.0,high,stage 2,1,0,3,1
+59,Male,Cleveland,typical angina,178.0,270.0,0,lv hypertrophy,145.0,0,4.2,downsloping,reversible defect,0,0,55-64,90.1,high,stage 2,1,0,4,1
+60,Female,Cleveland,asymptomatic,158.0,305.0,0,lv hypertrophy,161.0,0,0.0,upsloping,normal,1,0,55-64,100.6,high,stage 2,0,1,3,0
+63,Female,Cleveland,atypical angina,140.0,195.0,0,normal,179.0,0,0.0,upsloping,normal,0,0,55-64,114.0,desirable,stage 2,0,0,2,0
+42,Male,Cleveland,non-anginal,120.0,240.0,1,normal,194.0,0,0.8,downsloping,reversible defect,0,0,<45,109.0,high,elevated,1,0,3,1
+66,Male,Cleveland,atypical angina,160.0,246.0,0,normal,120.0,1,0.0,flat,fixed defect,1,0,65+,77.9,high,stage 2,0,0,4,2
+54,Male,Cleveland,atypical angina,192.0,283.0,0,lv hypertrophy,195.0,0,0.0,upsloping,reversible defect,1,0,45-54,117.5,high,stage 2,0,0,3,0
+69,Male,Cleveland,non-anginal,140.0,254.0,0,lv hypertrophy,146.0,0,2.0,flat,reversible defect,1,0,65+,96.7,high,stage 2,1,0,4,1
+50,Male,Cleveland,non-anginal,129.0,196.0,0,normal,163.0,0,0.0,upsloping,normal,0,0,45-54,95.9,desirable,elevated,0,0,1,0
+51,Male,Cleveland,asymptomatic,140.0,298.0,0,normal,122.0,1,4.2,flat,reversible defect,1,0,45-54,72.2,high,stage 2,1,1,3,3
+43,Male,Cleveland,asymptomatic,132.0,247.0,1,lv hypertrophy,143.0,1,0.1,flat,reversible defect,1,0,<45,80.8,high,stage 1,1,1,3,3
+62,Female,Cleveland,asymptomatic,138.0,294.0,1,normal,106.0,0,1.9,flat,normal,1,0,55-64,67.1,high,stage 1,1,1,3,2
+68,Female,Cleveland,non-anginal,120.0,211.0,0,lv hypertrophy,115.0,0,1.5,flat,normal,0,0,65+,75.7,borderline,elevated,1,0,1,2
+67,Male,Cleveland,asymptomatic,100.0,299.0,0,lv hypertrophy,125.0,1,0.9,flat,normal,1,0,65+,81.7,high,normal,1,1,3,3
+69,Male,Cleveland,typical angina,160.0,234.0,1,lv hypertrophy,131.0,0,0.1,flat,normal,0,0,65+,86.8,borderline,stage 2,1,0,4,1
+45,Female,Cleveland,asymptomatic,138.0,236.0,0,lv hypertrophy,152.0,1,0.2,flat,normal,0,0,45-54,86.9,borderline,stage 1,1,1,0,2
+50,Female,Cleveland,atypical angina,120.0,244.0,0,normal,162.0,0,1.1,upsloping,normal,0,0,45-54,95.3,high,elevated,1,0,1,1
+59,Male,Cleveland,typical angina,160.0,273.0,0,lv hypertrophy,125.0,0,0.0,upsloping,normal,1,0,55-64,77.6,high,stage 2,0,0,4,1
+50,Female,Cleveland,asymptomatic,110.0,254.0,0,lv hypertrophy,159.0,0,0.0,upsloping,normal,0,0,45-54,93.5,high,normal,0,1,1,0
+64,Female,Cleveland,asymptomatic,180.0,325.0,0,normal,154.0,1,0.0,upsloping,normal,0,0,55-64,98.7,high,stage 2,0,1,3,1
+57,Male,Cleveland,non-anginal,150.0,126.0,1,normal,173.0,0,0.2,upsloping,reversible defect,0,0,55-64,106.1,desirable,stage 2,1,0,4,1
+64,Female,Cleveland,non-anginal,140.0,313.0,0,normal,133.0,0,0.2,upsloping,reversible defect,0,0,55-64,85.3,high,stage 2,1,0,3,1
+43,Male,Cleveland,asymptomatic,110.0,211.0,0,normal,161.0,0,0.0,upsloping,reversible defect,0,0,<45,91.0,borderline,normal,0,1,1,0
+45,Male,Cleveland,asymptomatic,142.0,309.0,0,lv hypertrophy,147.0,1,0.0,flat,reversible defect,1,0,45-54,84.0,high,stage 2,0,1,3,2
+58,Male,Cleveland,asymptomatic,128.0,259.0,0,lv hypertrophy,130.0,1,3.0,flat,reversible defect,1,0,55-64,80.2,high,elevated,1,1,3,3
+50,Male,Cleveland,asymptomatic,144.0,200.0,0,lv hypertrophy,126.0,1,0.9,flat,reversible defect,1,0,45-54,74.1,borderline,stage 2,1,1,2,3
+55,Male,Cleveland,atypical angina,130.0,262.0,0,normal,155.0,0,0.0,upsloping,normal,0,0,55-64,93.9,high,stage 1,0,0,3,0
+62,Female,Cleveland,asymptomatic,150.0,244.0,0,normal,154.0,1,1.4,flat,normal,1,0,55-64,97.5,high,stage 2,1,1,3,2
+37,Female,Cleveland,non-anginal,120.0,215.0,0,normal,170.0,0,0.0,upsloping,normal,0,0,<45,92.9,borderline,elevated,0,0,0,0
+38,Male,Cleveland,typical angina,120.0,231.0,0,normal,182.0,1,3.8,flat,reversible defect,1,0,<45,100.0,borderline,elevated,1,0,1,2
+41,Male,Cleveland,non-anginal,130.0,214.0,0,lv hypertrophy,168.0,0,2.0,flat,normal,0,0,<45,93.9,borderline,stage 1,1,0,1,1
+66,Female,Cleveland,asymptomatic,178.0,228.0,1,normal,165.0,1,1.0,flat,reversible defect,1,0,65+,107.1,borderline,stage 2,1,1,3,2
+52,Male,Cleveland,asymptomatic,112.0,230.0,0,normal,160.0,0,0.0,upsloping,normal,1,0,45-54,95.2,borderline,normal,0,1,1,0
+56,Male,Cleveland,typical angina,120.0,193.0,0,lv hypertrophy,162.0,0,1.9,flat,reversible defect,0,0,55-64,98.8,desirable,elevated,1,0,2,1
+46,Female,Cleveland,atypical angina,105.0,204.0,0,normal,172.0,0,0.0,upsloping,normal,0,0,45-54,98.9,borderline,normal,0,0,0,0
+46,Female,Cleveland,asymptomatic,138.0,243.0,0,lv hypertrophy,152.0,1,0.0,flat,normal,0,0,45-54,87.4,high,stage 1,0,1,1,1
+64,Female,Cleveland,asymptomatic,130.0,303.0,0,normal,122.0,0,2.0,flat,normal,0,0,55-64,78.2,high,stage 1,1,1,2,2
+59,Male,Cleveland,asymptomatic,138.0,271.0,0,lv hypertrophy,182.0,0,0.0,upsloping,normal,0,0,55-64,113.0,high,stage 1,0,1,3,0
+41,Female,Cleveland,non-anginal,112.0,268.0,0,lv hypertrophy,172.0,1,0.0,upsloping,normal,0,0,<45,96.1,high,normal,0,0,1,1
+54,Female,Cleveland,non-anginal,108.0,267.0,0,lv hypertrophy,167.0,0,0.0,upsloping,normal,0,0,45-54,100.6,high,normal,0,0,1,0
+39,Female,Cleveland,non-anginal,94.0,199.0,0,normal,179.0,0,0.0,upsloping,normal,0,0,<45,98.9,desirable,normal,0,0,0,0
+53,Male,Cleveland,asymptomatic,123.0,282.0,0,normal,95.0,1,2.0,flat,reversible defect,1,0,45-54,56.9,high,elevated,1,1,2,3
+63,Female,Cleveland,asymptomatic,108.0,269.0,0,normal,169.0,1,1.8,flat,normal,1,0,55-64,107.6,high,normal,1,1,2,2
+34,Female,Cleveland,atypical angina,118.0,210.0,0,normal,192.0,0,0.7,upsloping,normal,0,0,<45,103.2,borderline,normal,1,0,0,1
+47,Male,Cleveland,asymptomatic,112.0,204.0,0,normal,143.0,0,0.1,upsloping,normal,0,0,45-54,82.7,borderline,normal,1,1,1,2
+67,Female,Cleveland,non-anginal,152.0,277.0,0,normal,172.0,0,0.0,upsloping,normal,0,0,65+,112.4,high,stage 2,0,0,3,0
+54,Male,Cleveland,asymptomatic,110.0,206.0,0,lv hypertrophy,108.0,1,0.0,flat,normal,1,0,45-54,65.1,borderline,normal,0,1,1,2
+66,Male,Cleveland,asymptomatic,112.0,212.0,0,lv hypertrophy,132.0,1,0.1,upsloping,normal,1,0,65+,85.7,borderline,normal,1,1,2,2
+52,Female,Cleveland,non-anginal,136.0,196.0,0,lv hypertrophy,169.0,0,0.1,flat,normal,0,0,45-54,100.6,desirable,stage 1,1,0,0,1
+55,Female,Cleveland,asymptomatic,180.0,327.0,0,st-t abnormality,117.0,1,3.4,flat,normal,1,0,55-64,70.9,high,stage 2,1,1,3,3
+49,Male,Cleveland,non-anginal,118.0,149.0,0,lv hypertrophy,126.0,0,0.8,upsloping,normal,1,0,45-54,73.7,desirable,normal,1,0,1,2
+74,Female,Cleveland,atypical angina,120.0,269.0,0,lv hypertrophy,121.0,1,0.2,upsloping,normal,0,0,65+,82.9,high,elevated,1,0,2,3
+54,Female,Cleveland,non-anginal,160.0,201.0,0,normal,163.0,0,0.0,upsloping,normal,0,0,45-54,98.2,borderline,stage 2,0,0,1,0
+54,Male,Cleveland,asymptomatic,122.0,286.0,0,lv hypertrophy,116.0,1,3.2,flat,normal,1,0,45-54,69.9,high,elevated,1,1,2,3
+56,Male,Cleveland,asymptomatic,130.0,283.0,1,lv hypertrophy,103.0,1,1.6,downsloping,reversible defect,1,0,55-64,62.8,high,stage 1,1,1,4,3
+46,Male,Cleveland,asymptomatic,120.0,249.0,0,lv hypertrophy,144.0,0,0.8,upsloping,reversible defect,1,0,45-54,82.8,high,elevated,1,1,2,2
+49,Female,Cleveland,atypical angina,134.0,271.0,0,normal,162.0,0,0.0,flat,normal,0,0,45-54,94.7,high,stage 1,0,0,1,0
+42,Male,Cleveland,atypical angina,120.0,295.0,0,normal,162.0,0,0.0,upsloping,normal,0,0,<45,91.0,high,elevated,0,0,2,0
+41,Male,Cleveland,atypical angina,110.0,235.0,0,normal,153.0,0,0.0,upsloping,normal,0,0,<45,85.5,borderline,normal,0,0,1,0
+41,Female,Cleveland,atypical angina,126.0,306.0,0,normal,163.0,0,0.0,upsloping,normal,0,0,<45,91.1,high,elevated,0,0,1,0
+49,Female,Cleveland,asymptomatic,130.0,269.0,0,normal,163.0,0,0.0,upsloping,normal,0,0,45-54,95.3,high,stage 1,0,1,1,0
+61,Male,Cleveland,typical angina,134.0,234.0,0,normal,145.0,0,2.6,flat,normal,1,0,55-64,91.2,borderline,stage 1,1,0,2,1
+60,Female,Cleveland,non-anginal,120.0,178.0,1,normal,96.0,0,0.0,upsloping,normal,0,0,55-64,60.0,desirable,elevated,0,0,2,1
+67,Male,Cleveland,asymptomatic,120.0,237.0,0,normal,71.0,0,1.0,flat,normal,1,0,65+,46.4,borderline,elevated,1,1,2,2
+58,Male,Cleveland,asymptomatic,100.0,234.0,0,normal,156.0,0,0.1,upsloping,reversible defect,1,0,55-64,96.3,borderline,normal,1,1,2,1
+47,Male,Cleveland,asymptomatic,110.0,275.0,0,lv hypertrophy,118.0,1,1.0,flat,normal,1,0,45-54,68.2,high,normal,1,1,2,3
+52,Male,Cleveland,asymptomatic,125.0,212.0,0,normal,168.0,0,1.0,upsloping,reversible defect,1,0,45-54,100.0,borderline,elevated,1,1,1,1
+62,Male,Cleveland,atypical angina,128.0,208.0,1,lv hypertrophy,140.0,0,0.0,upsloping,normal,0,0,55-64,88.6,borderline,elevated,0,0,3,0
+57,Male,Cleveland,asymptomatic,110.0,201.0,0,normal,126.0,1,1.5,flat,fixed defect,0,0,55-64,77.3,borderline,normal,1,1,2,3
+58,Male,Cleveland,asymptomatic,146.0,218.0,0,normal,105.0,0,2.0,flat,reversible defect,1,0,55-64,64.8,borderline,stage 2,1,1,3,2
+64,Male,Cleveland,asymptomatic,128.0,263.0,0,normal,105.0,1,0.2,flat,reversible defect,0,0,55-64,67.3,high,elevated,1,1,3,3
+51,Female,Cleveland,non-anginal,120.0,295.0,0,lv hypertrophy,157.0,0,0.6,upsloping,normal,0,0,45-54,92.9,high,elevated,1,0,1,1
+43,Male,Cleveland,asymptomatic,115.0,303.0,0,normal,181.0,0,1.2,flat,normal,0,0,<45,102.3,high,normal,1,1,2,1
+42,Female,Cleveland,non-anginal,120.0,209.0,0,normal,173.0,0,0.0,flat,normal,0,0,<45,97.2,borderline,elevated,0,0,0,0
+67,Female,Cleveland,asymptomatic,106.0,223.0,0,normal,142.0,0,0.3,upsloping,normal,0,0,65+,92.8,borderline,normal,1,1,1,1
+76,Female,Cleveland,non-anginal,140.0,197.0,0,st-t abnormality,116.0,0,1.1,flat,normal,0,0,65+,80.6,desirable,stage 2,1,0,2,2
+70,Male,Cleveland,atypical angina,156.0,245.0,0,lv hypertrophy,143.0,0,0.0,upsloping,normal,0,0,65+,95.3,high,stage 2,0,0,4,0
+57,Male,Cleveland,atypical angina,124.0,261.0,0,normal,141.0,0,0.3,upsloping,reversible defect,1,0,55-64,86.5,high,elevated,1,0,3,1
+44,Female,Cleveland,non-anginal,118.0,242.0,0,normal,149.0,0,0.3,flat,normal,0,0,<45,84.7,high,normal,1,0,1,2
+58,Female,Cleveland,atypical angina,136.0,319.0,1,lv hypertrophy,152.0,0,0.0,upsloping,normal,1,0,55-64,93.8,high,stage 1,0,0,3,0
+60,Female,Cleveland,typical angina,150.0,240.0,0,normal,171.0,0,0.9,upsloping,normal,0,0,55-64,106.9,high,stage 2,1,0,3,1
+44,Male,Cleveland,non-anginal,120.0,226.0,0,normal,169.0,0,0.0,upsloping,normal,0,0,<45,96.0,borderline,elevated,0,0,1,0
+61,Male,Cleveland,asymptomatic,138.0,166.0,0,lv hypertrophy,125.0,1,3.6,flat,normal,1,0,55-64,78.6,desirable,stage 1,1,1,2,3
+42,Male,Cleveland,asymptomatic,136.0,315.0,0,normal,125.0,1,1.8,flat,fixed defect,1,0,<45,70.2,high,stage 1,1,1,2,3
+52,Male,Cleveland,asymptomatic,128.0,204.0,1,normal,156.0,1,1.0,flat,unknown,1,0,45-54,92.9,borderline,elevated,1,1,2,2
+59,Male,Cleveland,non-anginal,126.0,218.0,1,normal,134.0,0,2.2,flat,fixed defect,1,0,55-64,83.2,borderline,elevated,1,0,3,2
+40,Male,Cleveland,asymptomatic,152.0,223.0,0,normal,181.0,0,0.0,upsloping,reversible defect,1,0,<45,100.6,borderline,stage 2,0,1,2,0
+42,Male,Cleveland,non-anginal,130.0,180.0,0,normal,150.0,0,0.0,upsloping,normal,0,0,<45,84.3,desirable,stage 1,0,0,1,1
+61,Male,Cleveland,asymptomatic,140.0,207.0,0,lv hypertrophy,138.0,1,1.9,upsloping,reversible defect,1,0,55-64,86.8,borderline,stage 2,1,1,3,2
+66,Male,Cleveland,asymptomatic,160.0,228.0,0,lv hypertrophy,138.0,0,2.3,upsloping,fixed defect,0,0,65+,89.6,borderline,stage 2,1,1,3,1
+46,Male,Cleveland,asymptomatic,140.0,311.0,0,normal,120.0,1,1.8,flat,reversible defect,1,0,45-54,69.0,high,stage 2,1,1,3,3
+71,Female,Cleveland,asymptomatic,112.0,149.0,0,normal,125.0,0,1.6,flat,normal,0,0,65+,83.9,desirable,normal,1,1,1,2
+59,Male,Cleveland,typical angina,134.0,204.0,0,normal,162.0,0,0.8,upsloping,normal,1,0,55-64,100.6,borderline,stage 1,1,0,2,1
+64,Male,Cleveland,typical angina,170.0,227.0,0,lv hypertrophy,155.0,0,0.6,flat,reversible defect,0,0,55-64,99.4,borderline,stage 2,1,0,3,1
+66,Female,Cleveland,non-anginal,146.0,278.0,0,lv hypertrophy,152.0,0,0.0,flat,normal,0,0,65+,98.7,high,stage 2,0,0,3,0
+39,Female,Cleveland,non-anginal,138.0,220.0,0,normal,152.0,0,0.0,flat,normal,0,0,<45,84.0,borderline,stage 1,0,0,0,1
+57,Male,Cleveland,atypical angina,154.0,232.0,0,lv hypertrophy,164.0,0,0.0,upsloping,normal,1,0,55-64,100.6,borderline,stage 2,0,0,3,0
+58,Female,Cleveland,asymptomatic,130.0,197.0,0,normal,131.0,0,0.6,flat,normal,0,0,55-64,80.9,desirable,stage 1,1,1,1,2
+57,Male,Cleveland,asymptomatic,110.0,335.0,0,normal,143.0,1,3.0,flat,reversible defect,1,0,55-64,87.7,high,normal,1,1,3,2
+47,Male,Cleveland,non-anginal,130.0,253.0,0,normal,179.0,0,0.0,upsloping,normal,0,0,45-54,103.5,high,stage 1,0,0,2,0
+55,Female,Cleveland,asymptomatic,128.0,205.0,0,st-t abnormality,130.0,1,2.0,flat,reversible defect,1,0,55-64,78.8,borderline,elevated,1,1,1,3
+35,Male,Cleveland,atypical angina,122.0,192.0,0,normal,174.0,0,0.0,upsloping,normal,0,0,<45,94.1,desirable,elevated,0,0,1,0
+61,Male,Cleveland,asymptomatic,148.0,203.0,0,normal,161.0,0,0.0,upsloping,reversible defect,1,0,55-64,101.3,borderline,stage 2,0,1,3,0
+58,Male,Cleveland,asymptomatic,114.0,318.0,0,st-t abnormality,140.0,0,4.4,downsloping,fixed defect,1,0,55-64,86.4,high,normal,1,1,3,1
+58,Female,Cleveland,asymptomatic,170.0,225.0,1,lv hypertrophy,146.0,1,2.8,flat,fixed defect,1,0,55-64,90.1,borderline,stage 2,1,1,3,2
+58,Male,Cleveland,atypical angina,125.0,220.0,0,normal,144.0,0,0.4,flat,reversible defect,0,0,55-64,88.9,borderline,elevated,1,0,2,1
+56,Male,Cleveland,atypical angina,130.0,221.0,0,lv hypertrophy,163.0,0,0.0,upsloping,reversible defect,0,0,55-64,99.4,borderline,stage 1,0,0,2,0
+56,Male,Cleveland,atypical angina,120.0,240.0,0,normal,169.0,0,0.0,downsloping,normal,0,0,55-64,103.0,high,elevated,0,0,3,0
+67,Male,Cleveland,non-anginal,152.0,212.0,0,lv hypertrophy,150.0,0,0.8,flat,reversible defect,1,0,65+,98.0,borderline,stage 2,1,0,3,1
+55,Female,Cleveland,atypical angina,132.0,342.0,0,normal,166.0,0,1.2,upsloping,normal,0,0,55-64,100.6,high,stage 1,1,0,2,1
+44,Male,Cleveland,asymptomatic,120.0,169.0,0,normal,144.0,1,2.8,downsloping,fixed defect,1,0,<45,81.8,desirable,elevated,1,1,1,3
+63,Male,Cleveland,asymptomatic,140.0,187.0,0,lv hypertrophy,144.0,1,4.0,upsloping,reversible defect,1,0,55-64,91.7,desirable,stage 2,1,1,3,2
+63,Female,Cleveland,asymptomatic,124.0,197.0,0,normal,136.0,1,0.0,flat,normal,1,0,55-64,86.6,desirable,elevated,0,1,1,1
+41,Male,Cleveland,atypical angina,120.0,157.0,0,normal,182.0,0,0.0,upsloping,normal,0,0,<45,101.7,desirable,elevated,0,0,1,0
+59,Male,Cleveland,asymptomatic,164.0,176.0,1,lv hypertrophy,90.0,0,1.0,flat,fixed defect,1,0,55-64,55.9,desirable,stage 2,1,1,4,2
+57,Female,Cleveland,asymptomatic,140.0,241.0,0,normal,123.0,1,0.2,flat,reversible defect,1,0,55-64,75.5,high,stage 2,1,1,3,3
+45,Male,Cleveland,typical angina,110.0,264.0,0,normal,132.0,0,1.2,flat,reversible defect,1,0,45-54,75.4,high,normal,1,0,2,2
+68,Male,Cleveland,asymptomatic,144.0,193.0,1,normal,141.0,0,3.4,flat,reversible defect,1,0,65+,92.8,desirable,stage 2,1,1,4,1
+57,Male,Cleveland,asymptomatic,130.0,131.0,0,normal,115.0,1,1.2,flat,reversible defect,1,0,55-64,70.6,desirable,stage 1,1,1,2,3
+57,Female,Cleveland,atypical angina,130.0,236.0,0,lv hypertrophy,174.0,0,0.0,flat,normal,1,0,55-64,106.7,borderline,stage 1,0,0,1,0
+38,Male,Cleveland,non-anginal,138.0,175.0,0,normal,173.0,0,0.0,upsloping,normal,0,0,<45,95.1,desirable,stage 1,0,0,1,0
+28,Male,Cleveland,atypical angina,130.0,132.0,0,lv hypertrophy,185.0,0,0.0,unknown,unknown,0,0,<45,96.4,desirable,stage 1,0,0,1,0
+29,Male,Hungary,atypical angina,120.0,243.0,0,normal,160.0,0,0.0,unknown,unknown,0,0,<45,83.8,high,elevated,0,0,2,1
+29,Male,Hungary,atypical angina,140.0,244.0,0,normal,170.0,0,0.0,unknown,unknown,0,1,<45,89.0,unknown,stage 2,0,0,2,0
+30,Female,Hungary,typical angina,170.0,237.0,0,st-t abnormality,170.0,0,0.0,unknown,fixed defect,0,0,<45,89.5,borderline,stage 2,0,0,1,0
+31,Female,Hungary,atypical angina,100.0,219.0,0,st-t abnormality,150.0,0,0.0,unknown,unknown,0,0,<45,79.4,borderline,normal,0,0,0,1
+32,Female,Hungary,atypical angina,105.0,198.0,0,normal,165.0,0,0.0,unknown,unknown,0,0,<45,87.8,desirable,normal,0,0,0,0
+32,Male,Hungary,atypical angina,110.0,225.0,0,normal,184.0,0,0.0,unknown,unknown,0,0,<45,97.9,borderline,normal,0,0,1,0
+32,Male,Hungary,atypical angina,125.0,254.0,0,normal,155.0,0,0.0,unknown,unknown,0,0,<45,82.4,high,elevated,0,0,2,1
+33,Male,Hungary,non-anginal,120.0,298.0,0,normal,185.0,0,0.0,unknown,unknown,0,0,<45,98.9,high,elevated,0,0,2,0
+34,Female,Hungary,atypical angina,130.0,161.0,0,normal,190.0,0,0.0,unknown,unknown,0,0,<45,102.2,desirable,stage 1,0,0,0,0
+34,Male,Hungary,atypical angina,150.0,214.0,0,st-t abnormality,168.0,0,0.0,unknown,unknown,0,0,<45,90.3,borderline,stage 2,0,0,2,0
+34,Male,Hungary,atypical angina,98.0,220.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,80.6,borderline,normal,0,0,1,1
+35,Female,Hungary,typical angina,120.0,160.0,0,st-t abnormality,185.0,0,0.0,unknown,unknown,0,0,<45,100.0,desirable,elevated,0,0,0,0
+35,Female,Hungary,asymptomatic,140.0,167.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,81.1,desirable,stage 2,0,1,1,1
+35,Male,Hungary,atypical angina,120.0,308.0,0,lv hypertrophy,180.0,0,0.0,unknown,unknown,0,0,<45,97.3,high,elevated,0,0,2,0
+35,Male,Hungary,atypical angina,150.0,264.0,0,normal,168.0,0,0.0,unknown,unknown,0,0,<45,90.8,high,stage 2,0,0,3,0
+36,Male,Hungary,atypical angina,120.0,166.0,0,normal,180.0,0,0.0,unknown,unknown,0,0,<45,97.8,desirable,elevated,0,0,1,0
+36,Male,Hungary,non-anginal,112.0,340.0,0,normal,184.0,0,1.0,flat,normal,0,0,<45,100.0,high,normal,1,0,2,1
+36,Male,Hungary,non-anginal,130.0,209.0,0,normal,178.0,0,0.0,unknown,unknown,0,0,<45,96.7,borderline,stage 1,0,0,1,0
+36,Male,Hungary,non-anginal,150.0,160.0,0,normal,172.0,0,0.0,unknown,unknown,0,0,<45,93.5,desirable,stage 2,0,0,2,0
+37,Female,Hungary,atypical angina,120.0,260.0,0,normal,130.0,0,0.0,unknown,unknown,0,0,<45,71.0,high,elevated,0,0,1,1
+37,Female,Hungary,non-anginal,130.0,211.0,0,normal,142.0,0,0.0,unknown,unknown,0,0,<45,77.6,borderline,stage 1,0,0,0,1
+37,Female,Hungary,asymptomatic,130.0,173.0,0,st-t abnormality,184.0,0,0.0,unknown,unknown,0,0,<45,100.5,desirable,stage 1,0,1,0,0
+37,Male,Hungary,atypical angina,130.0,283.0,0,st-t abnormality,98.0,0,0.0,unknown,unknown,0,0,<45,53.6,high,stage 1,0,0,2,1
+37,Male,Hungary,non-anginal,130.0,194.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,82.0,desirable,stage 1,0,0,1,1
+37,Male,Hungary,asymptomatic,120.0,223.0,0,normal,168.0,0,0.0,unknown,normal,0,0,<45,91.8,borderline,elevated,0,1,1,0
+37,Male,Hungary,asymptomatic,130.0,315.0,0,normal,158.0,0,0.0,unknown,unknown,0,0,<45,86.3,high,stage 1,0,1,2,0
+38,Female,Hungary,atypical angina,120.0,275.0,0,normal,129.0,0,0.0,unknown,unknown,0,0,<45,70.9,high,elevated,0,0,1,1
+38,Male,Hungary,atypical angina,140.0,297.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,82.4,high,stage 2,0,0,3,1
+38,Male,Hungary,non-anginal,145.0,292.0,0,normal,130.0,0,0.0,unknown,unknown,0,0,<45,71.4,high,stage 2,0,0,3,1
+39,Female,Hungary,non-anginal,110.0,182.0,0,st-t abnormality,180.0,0,0.0,unknown,unknown,0,0,<45,99.4,desirable,normal,0,0,0,0
+39,Male,Hungary,atypical angina,120.0,244.0,0,st-t abnormality,146.0,0,2.0,upsloping,unknown,0,1,<45,80.7,unknown,elevated,1,0,1,2
+39,Male,Hungary,atypical angina,120.0,200.0,0,normal,160.0,1,1.0,flat,unknown,0,0,<45,88.4,borderline,elevated,1,0,1,2
+39,Male,Hungary,atypical angina,120.0,204.0,0,normal,145.0,0,0.0,unknown,unknown,0,0,<45,80.1,borderline,elevated,0,0,1,1
+39,Male,Hungary,atypical angina,130.0,244.0,0,normal,120.0,0,0.0,unknown,unknown,0,1,<45,66.3,unknown,stage 1,0,0,1,1
+39,Male,Hungary,atypical angina,190.0,241.0,0,normal,106.0,0,0.0,unknown,unknown,0,0,<45,58.6,high,stage 2,0,0,3,1
+39,Male,Hungary,non-anginal,120.0,339.0,0,normal,170.0,0,0.0,unknown,unknown,0,0,<45,93.9,high,elevated,0,0,2,0
+39,Male,Hungary,non-anginal,160.0,147.0,1,normal,160.0,0,0.0,unknown,unknown,0,0,<45,88.4,desirable,stage 2,0,0,3,0
+39,Male,Hungary,asymptomatic,110.0,273.0,0,normal,132.0,0,0.0,unknown,unknown,0,0,<45,72.9,high,normal,0,1,2,1
+39,Male,Hungary,asymptomatic,130.0,307.0,0,normal,140.0,0,0.0,unknown,unknown,0,0,<45,77.3,high,stage 1,0,1,2,1
+40,Male,Hungary,atypical angina,130.0,275.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,83.3,high,stage 1,0,0,2,1
+40,Male,Hungary,atypical angina,140.0,289.0,0,normal,172.0,0,0.0,unknown,unknown,0,0,<45,95.6,high,stage 2,0,0,3,0
+40,Male,Hungary,non-anginal,130.0,215.0,0,normal,138.0,0,0.0,unknown,unknown,0,0,<45,76.7,borderline,stage 1,0,0,1,1
+40,Male,Hungary,non-anginal,130.0,281.0,0,normal,167.0,0,0.0,unknown,unknown,0,0,<45,92.8,high,stage 1,0,0,2,0
+40,Male,Hungary,non-anginal,140.0,244.0,0,normal,188.0,0,0.0,unknown,unknown,0,1,<45,104.4,unknown,stage 2,0,0,2,0
+41,Female,Hungary,atypical angina,110.0,250.0,0,st-t abnormality,142.0,0,0.0,unknown,unknown,0,0,<45,79.3,high,normal,0,0,1,1
+41,Female,Hungary,atypical angina,125.0,184.0,0,normal,180.0,0,0.0,unknown,unknown,0,0,<45,100.6,desirable,elevated,0,0,0,0
+41,Female,Hungary,atypical angina,130.0,245.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,83.8,high,stage 1,0,0,1,1
+41,Male,Hungary,atypical angina,120.0,291.0,0,st-t abnormality,160.0,0,0.0,unknown,unknown,0,0,<45,89.4,high,elevated,0,0,2,0
+41,Male,Hungary,atypical angina,120.0,295.0,0,normal,170.0,0,0.0,unknown,unknown,0,0,<45,95.0,high,elevated,0,0,2,0
+41,Male,Hungary,atypical angina,125.0,269.0,0,normal,144.0,0,0.0,unknown,unknown,0,0,<45,80.4,high,elevated,0,0,2,1
+41,Male,Hungary,asymptomatic,112.0,250.0,0,normal,142.0,0,0.0,unknown,unknown,0,0,<45,79.3,high,normal,0,1,2,1
+42,Female,Hungary,non-anginal,115.0,211.0,0,st-t abnormality,137.0,0,0.0,unknown,unknown,0,0,<45,77.0,borderline,normal,0,0,0,1
+42,Male,Hungary,atypical angina,120.0,196.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,<45,84.3,desirable,elevated,0,0,1,1
+42,Male,Hungary,atypical angina,120.0,198.0,0,normal,155.0,0,0.0,unknown,unknown,0,0,<45,87.1,desirable,elevated,0,0,1,0
+42,Male,Hungary,atypical angina,150.0,268.0,0,normal,136.0,0,0.0,unknown,unknown,0,0,<45,76.4,high,stage 2,0,0,3,1
+42,Male,Hungary,non-anginal,120.0,228.0,0,normal,152.0,1,1.5,flat,unknown,0,0,<45,85.4,borderline,elevated,1,0,1,2
+42,Male,Hungary,non-anginal,160.0,147.0,0,normal,146.0,0,0.0,unknown,unknown,0,0,<45,82.0,desirable,stage 2,0,0,2,1
+42,Male,Hungary,asymptomatic,140.0,358.0,0,normal,170.0,0,0.0,unknown,unknown,0,0,<45,95.5,high,stage 2,0,1,3,0
+43,Female,Hungary,typical angina,100.0,223.0,0,normal,142.0,0,0.0,unknown,unknown,0,0,<45,80.2,borderline,normal,0,0,0,1
+43,Female,Hungary,atypical angina,120.0,201.0,0,normal,165.0,0,0.0,unknown,unknown,0,0,<45,93.2,borderline,elevated,0,0,0,0
+43,Female,Hungary,atypical angina,120.0,215.0,0,st-t abnormality,175.0,0,0.0,unknown,unknown,0,0,<45,98.9,borderline,elevated,0,0,0,0
+43,Female,Hungary,atypical angina,120.0,249.0,0,st-t abnormality,176.0,0,0.0,unknown,unknown,0,0,<45,99.4,high,elevated,0,0,1,0
+43,Female,Hungary,atypical angina,120.0,266.0,0,normal,118.0,0,0.0,unknown,unknown,0,0,<45,66.7,high,elevated,0,0,1,1
+43,Female,Hungary,atypical angina,150.0,186.0,0,normal,154.0,0,0.0,unknown,unknown,0,0,<45,87.0,desirable,stage 2,0,0,1,0
+43,Female,Hungary,non-anginal,150.0,244.0,0,normal,175.0,0,0.0,unknown,normal,0,1,<45,98.9,unknown,stage 2,0,0,1,0
+43,Male,Hungary,atypical angina,142.0,207.0,0,normal,138.0,0,0.0,unknown,unknown,0,0,<45,78.0,borderline,stage 2,0,0,2,1
+44,Female,Hungary,asymptomatic,120.0,218.0,0,st-t abnormality,115.0,0,0.0,unknown,unknown,0,0,<45,65.3,borderline,elevated,0,1,0,1
+44,Male,Hungary,atypical angina,120.0,184.0,0,normal,142.0,0,1.0,flat,unknown,0,0,<45,80.7,desirable,elevated,1,0,1,2
+44,Male,Hungary,atypical angina,130.0,215.0,0,normal,135.0,0,0.0,unknown,unknown,0,0,<45,76.7,borderline,stage 1,0,0,1,1
+44,Male,Hungary,asymptomatic,150.0,412.0,0,normal,170.0,0,0.0,unknown,unknown,0,0,<45,96.6,high,stage 2,0,1,3,0
+45,Female,Hungary,atypical angina,130.0,237.0,0,normal,170.0,0,0.0,unknown,unknown,0,0,45-54,97.1,borderline,stage 1,0,0,0,0
+45,Female,Hungary,atypical angina,180.0,244.0,0,normal,180.0,0,0.0,unknown,unknown,0,1,45-54,102.9,unknown,stage 2,0,0,1,0
+45,Female,Hungary,asymptomatic,132.0,297.0,0,normal,144.0,0,0.0,unknown,unknown,0,0,45-54,82.3,high,stage 1,0,1,1,1
+45,Male,Hungary,atypical angina,140.0,224.0,1,normal,122.0,0,0.0,unknown,unknown,0,0,45-54,69.7,borderline,stage 2,0,0,3,1
+45,Male,Hungary,non-anginal,135.0,244.0,0,normal,110.0,0,0.0,unknown,unknown,0,1,45-54,62.9,unknown,stage 1,0,0,1,1
+45,Male,Hungary,asymptomatic,120.0,225.0,0,normal,140.0,0,0.0,unknown,unknown,0,0,45-54,80.0,borderline,elevated,0,1,1,1
+45,Male,Hungary,asymptomatic,140.0,224.0,0,normal,144.0,0,0.0,unknown,unknown,0,0,45-54,82.3,borderline,stage 2,0,1,2,1
+46,Female,Hungary,asymptomatic,130.0,238.0,0,normal,90.0,0,0.0,unknown,unknown,0,0,45-54,51.7,borderline,stage 1,0,1,0,1
+46,Male,Hungary,atypical angina,140.0,275.0,0,normal,165.0,1,0.0,unknown,unknown,0,0,45-54,94.8,high,stage 2,0,0,3,1
+46,Male,Hungary,non-anginal,120.0,230.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,45-54,86.2,borderline,elevated,0,0,1,0
+46,Male,Hungary,non-anginal,150.0,163.0,0,normal,116.0,0,0.0,unknown,unknown,0,0,45-54,66.7,desirable,stage 2,0,0,2,1
+46,Male,Hungary,asymptomatic,110.0,238.0,0,st-t abnormality,140.0,1,1.0,flat,normal,0,0,45-54,80.5,borderline,normal,1,1,1,3
+46,Male,Hungary,asymptomatic,110.0,240.0,0,st-t abnormality,140.0,0,0.0,unknown,normal,0,0,45-54,80.5,high,normal,0,1,2,1
+46,Male,Hungary,asymptomatic,180.0,280.0,0,st-t abnormality,120.0,0,0.0,unknown,unknown,0,0,45-54,69.0,high,stage 2,0,1,3,1
+47,Female,Hungary,atypical angina,140.0,257.0,0,normal,135.0,0,1.0,upsloping,unknown,0,0,45-54,78.0,high,stage 2,1,0,2,2
+47,Female,Hungary,non-anginal,130.0,244.0,0,normal,145.0,0,2.0,flat,unknown,0,1,45-54,83.8,unknown,stage 1,1,0,0,2
+47,Male,Hungary,typical angina,110.0,249.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,45-54,86.7,high,normal,0,0,2,0
+47,Male,Hungary,atypical angina,160.0,263.0,0,normal,174.0,0,0.0,unknown,unknown,0,0,45-54,100.6,high,stage 2,0,0,3,0
+47,Male,Hungary,asymptomatic,140.0,276.0,1,normal,125.0,1,0.0,unknown,unknown,0,0,45-54,72.3,high,stage 2,0,1,4,2
+48,Female,Hungary,atypical angina,130.0,308.0,0,st-t abnormality,140.0,0,2.0,upsloping,unknown,0,0,45-54,81.4,high,stage 1,1,0,1,2
+48,Female,Hungary,atypical angina,120.0,244.0,1,st-t abnormality,148.0,0,0.0,unknown,unknown,0,1,45-54,86.0,unknown,elevated,0,0,1,0
+48,Female,Hungary,atypical angina,120.0,284.0,0,normal,120.0,0,0.0,unknown,unknown,0,0,45-54,69.8,high,elevated,0,0,1,1
+48,Female,Hungary,non-anginal,120.0,195.0,0,normal,125.0,0,0.0,unknown,unknown,0,0,45-54,72.7,desirable,elevated,0,0,0,1
+48,Female,Hungary,asymptomatic,108.0,163.0,0,normal,175.0,0,2.0,upsloping,unknown,0,0,45-54,101.7,desirable,normal,1,1,0,1
+48,Female,Hungary,asymptomatic,120.0,254.0,0,st-t abnormality,110.0,0,0.0,unknown,unknown,0,0,45-54,64.0,high,elevated,0,1,1,1
+48,Female,Hungary,asymptomatic,150.0,227.0,0,normal,130.0,1,1.0,flat,unknown,0,0,45-54,75.6,borderline,stage 2,1,1,1,3
+48,Male,Hungary,atypical angina,100.0,244.0,0,normal,100.0,0,0.0,unknown,unknown,0,1,45-54,58.1,unknown,normal,0,0,1,1
+48,Male,Hungary,atypical angina,130.0,245.0,0,normal,160.0,0,0.0,unknown,unknown,0,0,45-54,93.0,high,stage 1,0,0,2,0
+48,Male,Hungary,atypical angina,140.0,238.0,0,normal,118.0,0,0.0,unknown,unknown,0,0,45-54,68.6,borderline,stage 2,0,0,2,1
+48,Male,Hungary,non-anginal,110.0,211.0,0,normal,138.0,0,0.0,unknown,fixed defect,0,0,45-54,80.2,borderline,normal,0,0,1,1
+49,Female,Hungary,atypical angina,110.0,244.0,0,normal,160.0,0,0.0,unknown,unknown,0,1,45-54,93.6,unknown,normal,0,0,0,0
+49,Female,Hungary,atypical angina,124.0,201.0,0,normal,164.0,0,0.0,unknown,unknown,0,0,45-54,95.9,borderline,elevated,0,0,0,0
+49,Female,Hungary,non-anginal,130.0,207.0,0,st-t abnormality,135.0,0,0.0,unknown,unknown,0,0,45-54,78.9,borderline,stage 1,0,0,0,1
+49,Male,Hungary,atypical angina,100.0,253.0,0,normal,174.0,0,0.0,unknown,unknown,0,0,45-54,101.8,high,normal,0,0,2,0
+49,Male,Hungary,non-anginal,140.0,187.0,0,normal,172.0,0,0.0,unknown,unknown,0,0,45-54,100.6,desirable,stage 2,0,0,2,0
+49,Male,Hungary,asymptomatic,120.0,297.0,0,normal,132.0,0,1.0,flat,unknown,0,0,45-54,77.2,high,elevated,1,1,2,2
+49,Male,Hungary,asymptomatic,140.0,244.0,0,normal,130.0,0,0.0,unknown,unknown,0,1,45-54,76.0,unknown,stage 2,0,1,2,1
+50,Female,Hungary,atypical angina,110.0,202.0,0,normal,145.0,0,0.0,unknown,unknown,0,0,45-54,85.3,borderline,normal,0,0,0,0
+50,Female,Hungary,asymptomatic,120.0,328.0,0,normal,110.0,1,1.0,flat,unknown,0,0,45-54,64.7,high,elevated,1,1,1,3
+50,Male,Hungary,atypical angina,120.0,168.0,0,normal,160.0,0,0.0,unknown,unknown,0,0,45-54,94.1,desirable,elevated,0,0,1,0
+50,Male,Hungary,atypical angina,140.0,216.0,0,normal,170.0,0,0.0,unknown,normal,0,0,45-54,100.0,borderline,stage 2,0,0,2,0
+50,Male,Hungary,atypical angina,170.0,209.0,0,st-t abnormality,116.0,0,0.0,unknown,unknown,0,0,45-54,68.2,borderline,stage 2,0,0,2,1
+50,Male,Hungary,asymptomatic,140.0,129.0,0,normal,135.0,0,0.0,unknown,unknown,0,0,45-54,79.4,desirable,stage 2,0,1,2,1
+50,Male,Hungary,asymptomatic,150.0,215.0,0,normal,140.0,1,0.0,unknown,unknown,0,0,45-54,82.4,borderline,stage 2,0,1,2,2
+51,Female,Hungary,atypical angina,160.0,194.0,0,normal,170.0,0,0.0,unknown,unknown,0,0,45-54,100.6,desirable,stage 2,0,0,1,0
+51,Female,Hungary,non-anginal,110.0,190.0,0,normal,120.0,0,0.0,unknown,unknown,0,0,45-54,71.0,desirable,normal,0,0,0,1
+51,Female,Hungary,non-anginal,130.0,220.0,0,normal,160.0,1,2.0,upsloping,unknown,0,0,45-54,94.7,borderline,stage 1,1,0,0,2
+51,Female,Hungary,non-anginal,150.0,200.0,0,normal,120.0,0,0.5,upsloping,unknown,0,0,45-54,71.0,borderline,stage 2,1,0,1,2
+51,Male,Hungary,atypical angina,125.0,188.0,0,normal,145.0,0,0.0,unknown,unknown,0,0,45-54,85.8,desirable,elevated,0,0,1,0
+51,Male,Hungary,atypical angina,130.0,224.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,45-54,88.8,borderline,stage 1,0,0,1,0
+51,Male,Hungary,asymptomatic,130.0,179.0,0,normal,100.0,0,0.0,unknown,reversible defect,0,0,45-54,59.2,desirable,stage 1,0,1,1,1
+52,Female,Hungary,atypical angina,120.0,210.0,0,normal,148.0,0,0.0,unknown,unknown,0,0,45-54,88.1,borderline,elevated,0,0,0,0
+52,Female,Hungary,atypical angina,140.0,244.0,0,normal,140.0,0,0.0,unknown,unknown,0,1,45-54,83.3,unknown,stage 2,0,0,1,1
+52,Female,Hungary,non-anginal,125.0,272.0,0,normal,139.0,0,0.0,unknown,unknown,0,0,45-54,82.7,high,elevated,0,0,1,1
+52,Female,Hungary,asymptomatic,130.0,180.0,0,normal,140.0,1,1.5,flat,unknown,0,0,45-54,83.3,desirable,stage 1,1,1,0,3
+52,Male,Hungary,atypical angina,120.0,284.0,0,normal,118.0,0,0.0,unknown,unknown,0,0,45-54,70.2,high,elevated,0,0,2,1
+52,Male,Hungary,atypical angina,140.0,100.0,0,normal,138.0,1,0.0,unknown,unknown,0,0,45-54,82.1,desirable,stage 2,0,0,2,2
+52,Male,Hungary,atypical angina,160.0,196.0,0,normal,165.0,0,0.0,unknown,unknown,0,0,45-54,98.2,desirable,stage 2,0,0,2,0
+52,Male,Hungary,non-anginal,140.0,259.0,0,st-t abnormality,170.0,0,0.0,unknown,unknown,0,0,45-54,101.2,high,stage 2,0,0,3,0
+53,Female,Hungary,atypical angina,113.0,468.0,0,normal,127.0,0,0.0,unknown,unknown,0,0,45-54,76.0,high,normal,0,0,1,1
+53,Female,Hungary,atypical angina,140.0,216.0,0,normal,142.0,1,2.0,flat,unknown,0,0,45-54,85.0,borderline,stage 2,1,0,1,2
+53,Female,Hungary,non-anginal,120.0,274.0,0,normal,130.0,0,0.0,unknown,unknown,0,0,45-54,77.8,high,elevated,0,0,1,1
+53,Male,Hungary,atypical angina,120.0,244.0,0,normal,132.0,0,0.0,unknown,unknown,0,1,45-54,79.0,unknown,elevated,0,0,1,1
+53,Male,Hungary,atypical angina,140.0,320.0,0,normal,162.0,0,0.0,unknown,unknown,0,0,45-54,97.0,high,stage 2,0,0,3,0
+53,Male,Hungary,non-anginal,120.0,195.0,0,normal,140.0,0,0.0,unknown,unknown,0,0,45-54,83.8,desirable,elevated,0,0,1,1
+53,Male,Hungary,asymptomatic,124.0,260.0,0,st-t abnormality,112.0,1,3.0,flat,unknown,0,0,45-54,67.1,high,elevated,1,1,2,3
+53,Male,Hungary,asymptomatic,130.0,182.0,0,normal,148.0,0,0.0,unknown,unknown,0,0,45-54,88.6,desirable,stage 1,0,1,1,0
+53,Male,Hungary,asymptomatic,140.0,243.0,0,normal,155.0,0,0.0,unknown,unknown,0,0,45-54,92.8,high,stage 2,0,1,3,0
+54,Female,Hungary,atypical angina,120.0,221.0,0,normal,138.0,0,1.0,upsloping,unknown,0,0,45-54,83.1,borderline,elevated,1,0,0,2
+54,Female,Hungary,atypical angina,120.0,230.0,1,normal,140.0,0,0.0,unknown,unknown,0,0,45-54,84.3,borderline,elevated,0,0,1,1
+54,Female,Hungary,atypical angina,120.0,273.0,0,normal,150.0,0,1.5,flat,unknown,0,0,45-54,90.4,high,elevated,1,0,1,1
+54,Female,Hungary,atypical angina,130.0,253.0,0,st-t abnormality,155.0,0,0.0,unknown,unknown,0,0,45-54,93.4,high,stage 1,0,0,1,0
+54,Female,Hungary,atypical angina,140.0,309.0,0,st-t abnormality,140.0,0,0.0,unknown,unknown,0,0,45-54,84.3,high,stage 2,0,0,2,1
+54,Female,Hungary,atypical angina,150.0,230.0,0,normal,130.0,0,0.0,unknown,unknown,0,0,45-54,78.3,borderline,stage 2,0,0,1,1
+54,Female,Hungary,atypical angina,160.0,312.0,0,normal,130.0,0,0.0,unknown,unknown,0,0,45-54,78.3,high,stage 2,0,0,2,1
+54,Male,Hungary,typical angina,120.0,171.0,0,normal,137.0,0,2.0,upsloping,unknown,0,0,45-54,82.5,desirable,elevated,1,0,1,2
+54,Male,Hungary,atypical angina,110.0,208.0,0,normal,142.0,0,0.0,unknown,unknown,0,0,45-54,85.5,borderline,normal,0,0,1,0
+54,Male,Hungary,atypical angina,120.0,238.0,0,normal,154.0,0,0.0,unknown,unknown,0,0,45-54,92.8,borderline,elevated,0,0,1,0
+54,Male,Hungary,atypical angina,120.0,246.0,0,normal,110.0,0,0.0,unknown,unknown,0,0,45-54,66.3,high,elevated,0,0,2,1
+54,Male,Hungary,atypical angina,160.0,195.0,0,st-t abnormality,130.0,0,1.0,upsloping,unknown,0,0,45-54,78.3,desirable,stage 2,1,0,2,2
+54,Male,Hungary,atypical angina,160.0,305.0,0,normal,175.0,0,0.0,unknown,unknown,0,0,45-54,105.4,high,stage 2,0,0,3,0
+54,Male,Hungary,non-anginal,120.0,217.0,0,normal,137.0,0,0.0,unknown,unknown,0,0,45-54,82.5,borderline,elevated,0,0,1,1
+54,Male,Hungary,non-anginal,150.0,244.0,0,normal,122.0,0,0.0,unknown,unknown,0,1,45-54,73.5,unknown,stage 2,0,0,2,1
+54,Male,Hungary,asymptomatic,150.0,365.0,0,st-t abnormality,134.0,0,1.0,upsloping,unknown,0,0,45-54,80.7,high,stage 2,1,1,3,2
+55,Female,Hungary,atypical angina,110.0,344.0,0,st-t abnormality,160.0,0,0.0,unknown,unknown,0,0,55-64,97.0,high,normal,0,0,2,0
+55,Female,Hungary,atypical angina,122.0,320.0,0,normal,155.0,0,0.0,unknown,unknown,0,0,55-64,93.9,high,elevated,0,0,2,0
+55,Female,Hungary,atypical angina,130.0,394.0,0,lv hypertrophy,150.0,0,0.0,unknown,unknown,0,0,55-64,90.9,high,stage 1,0,0,2,0
+55,Male,Hungary,atypical angina,120.0,256.0,1,normal,137.0,0,0.0,unknown,reversible defect,0,0,55-64,83.0,high,elevated,0,0,4,1
+55,Male,Hungary,atypical angina,140.0,196.0,0,normal,150.0,0,0.0,unknown,reversible defect,0,0,55-64,90.9,desirable,stage 2,0,0,3,0
+55,Male,Hungary,atypical angina,145.0,326.0,0,normal,155.0,0,0.0,unknown,unknown,0,0,55-64,93.9,high,stage 2,0,0,4,0
+55,Male,Hungary,non-anginal,110.0,277.0,0,normal,160.0,0,0.0,unknown,unknown,0,0,55-64,97.0,high,normal,0,0,3,0
+55,Male,Hungary,non-anginal,120.0,220.0,0,lv hypertrophy,134.0,0,0.0,unknown,unknown,0,0,55-64,81.2,borderline,elevated,0,0,2,1
+55,Male,Hungary,asymptomatic,120.0,270.0,0,normal,140.0,0,0.0,unknown,unknown,0,0,55-64,84.8,high,elevated,0,1,3,1
+55,Male,Hungary,asymptomatic,140.0,229.0,0,normal,110.0,1,0.5,flat,unknown,0,0,55-64,66.7,borderline,stage 2,1,1,3,3
+56,Female,Hungary,non-anginal,130.0,219.0,0,st-t abnormality,164.0,0,0.0,unknown,reversible defect,0,0,55-64,100.0,borderline,stage 1,0,0,1,0
+56,Male,Hungary,atypical angina,130.0,184.0,0,normal,100.0,0,0.0,unknown,unknown,0,0,55-64,61.0,desirable,stage 1,0,0,2,1
+56,Male,Hungary,non-anginal,130.0,244.0,0,normal,114.0,0,0.0,unknown,unknown,0,1,55-64,69.5,unknown,stage 1,0,0,2,1
+56,Male,Hungary,non-anginal,130.0,276.0,0,normal,128.0,1,1.0,upsloping,fixed defect,0,0,55-64,78.0,high,stage 1,1,0,3,3
+56,Male,Hungary,asymptomatic,120.0,85.0,0,normal,140.0,0,0.0,unknown,unknown,0,0,55-64,85.4,desirable,elevated,0,1,2,0
+57,Female,Hungary,typical angina,130.0,308.0,0,normal,98.0,0,1.0,flat,unknown,0,0,55-64,60.1,high,stage 1,1,0,2,2
+57,Female,Hungary,asymptomatic,180.0,347.0,0,st-t abnormality,126.0,1,0.8,flat,unknown,0,0,55-64,77.3,high,stage 2,1,1,3,3
+57,Male,Hungary,atypical angina,140.0,260.0,1,normal,140.0,0,0.0,unknown,fixed defect,0,0,55-64,85.9,high,stage 2,0,0,5,0
+58,Male,Hungary,atypical angina,130.0,230.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,55-64,92.6,borderline,stage 1,0,0,2,0
+58,Male,Hungary,atypical angina,130.0,251.0,0,normal,110.0,0,0.0,unknown,unknown,0,0,55-64,67.9,high,stage 1,0,0,3,1
+58,Male,Hungary,non-anginal,140.0,179.0,0,normal,160.0,0,0.0,unknown,unknown,0,0,55-64,98.8,desirable,stage 2,0,0,3,0
+58,Male,Hungary,asymptomatic,135.0,222.0,0,normal,100.0,0,0.0,unknown,unknown,0,0,55-64,61.7,borderline,stage 1,0,1,2,1
+59,Female,Hungary,atypical angina,130.0,188.0,0,normal,124.0,0,1.0,flat,unknown,0,0,55-64,77.0,desirable,stage 1,1,0,1,2
+59,Male,Hungary,atypical angina,140.0,287.0,0,normal,150.0,0,0.0,unknown,unknown,0,0,55-64,93.2,high,stage 2,0,0,4,0
+59,Male,Hungary,non-anginal,130.0,318.0,0,normal,120.0,1,1.0,flat,normal,0,0,55-64,74.5,high,stage 1,1,0,3,3
+59,Male,Hungary,non-anginal,180.0,213.0,0,normal,100.0,0,0.0,unknown,unknown,0,0,55-64,62.1,borderline,stage 2,0,0,3,1
+59,Male,Hungary,asymptomatic,140.0,244.0,0,normal,140.0,0,0.0,unknown,unknown,0,1,55-64,87.0,unknown,stage 2,0,1,3,0
+60,Male,Hungary,non-anginal,120.0,246.0,0,lv hypertrophy,135.0,0,0.0,unknown,unknown,0,0,55-64,84.4,high,elevated,0,0,3,1
+61,Female,Hungary,asymptomatic,130.0,294.0,0,st-t abnormality,120.0,1,1.0,flat,unknown,0,0,55-64,75.5,high,stage 1,1,1,2,3
+61,Male,Hungary,asymptomatic,125.0,292.0,0,st-t abnormality,115.0,1,0.0,unknown,unknown,0,0,55-64,72.3,high,elevated,0,1,3,2
+62,Female,Hungary,typical angina,160.0,193.0,0,normal,116.0,0,0.0,unknown,unknown,0,0,55-64,73.4,desirable,stage 2,0,0,2,1
+62,Male,Hungary,atypical angina,140.0,271.0,0,normal,152.0,0,1.0,upsloping,unknown,0,0,55-64,96.2,high,stage 2,1,0,4,1
+31,Male,Hungary,asymptomatic,120.0,270.0,0,normal,153.0,1,1.5,flat,unknown,1,0,<45,81.0,high,elevated,1,1,2,3
+33,Female,Hungary,asymptomatic,100.0,246.0,0,normal,150.0,1,1.0,flat,unknown,1,0,<45,80.2,high,normal,1,1,1,3
+34,Male,Hungary,typical angina,140.0,156.0,0,normal,180.0,0,0.0,unknown,unknown,1,0,<45,96.8,desirable,stage 2,0,0,2,0
+35,Male,Hungary,atypical angina,110.0,257.0,0,normal,140.0,0,0.0,unknown,unknown,1,0,<45,75.7,high,normal,0,0,2,1
+36,Male,Hungary,atypical angina,120.0,267.0,0,normal,160.0,0,3.0,flat,unknown,1,0,<45,87.0,high,elevated,1,0,2,1
+37,Male,Hungary,asymptomatic,140.0,207.0,0,normal,130.0,1,1.5,flat,unknown,1,0,<45,71.0,borderline,stage 2,1,1,2,3
+38,Male,Hungary,asymptomatic,110.0,196.0,0,normal,166.0,0,0.0,unknown,unknown,1,0,<45,91.2,desirable,normal,0,1,1,0
+38,Male,Hungary,asymptomatic,120.0,282.0,0,normal,170.0,0,0.0,unknown,unknown,1,0,<45,93.4,high,elevated,0,1,2,0
+38,Male,Hungary,asymptomatic,92.0,117.0,0,normal,134.0,1,2.5,flat,unknown,1,0,<45,73.6,desirable,normal,1,1,1,3
+40,Male,Hungary,asymptomatic,120.0,466.0,0,normal,152.0,1,1.0,flat,fixed defect,1,0,<45,84.4,high,elevated,1,1,2,3
+41,Male,Hungary,asymptomatic,110.0,289.0,0,normal,170.0,0,0.0,unknown,fixed defect,1,0,<45,95.0,high,normal,0,1,2,0
+41,Male,Hungary,asymptomatic,120.0,237.0,0,normal,138.0,1,1.0,flat,unknown,1,0,<45,77.1,borderline,elevated,1,1,1,3
+43,Male,Hungary,asymptomatic,150.0,247.0,0,normal,130.0,1,2.0,flat,unknown,1,0,<45,73.4,high,stage 2,1,1,3,3
+46,Male,Hungary,asymptomatic,110.0,202.0,0,normal,150.0,1,0.0,unknown,unknown,1,0,45-54,86.2,borderline,normal,0,1,1,1
+46,Male,Hungary,asymptomatic,118.0,186.0,0,normal,124.0,0,0.0,unknown,reversible defect,1,0,45-54,71.3,desirable,normal,0,1,1,1
+46,Male,Hungary,asymptomatic,120.0,277.0,0,normal,125.0,1,1.0,flat,unknown,1,0,45-54,71.8,high,elevated,1,1,2,3
+47,Male,Hungary,non-anginal,140.0,193.0,0,normal,145.0,1,1.0,flat,unknown,1,0,45-54,83.8,desirable,stage 2,1,0,2,3
+47,Male,Hungary,asymptomatic,150.0,226.0,0,normal,98.0,1,1.5,flat,reversible defect,1,0,45-54,56.6,borderline,stage 2,1,1,2,3
+48,Male,Hungary,asymptomatic,106.0,263.0,1,normal,110.0,0,0.0,unknown,unknown,1,0,45-54,64.0,high,normal,0,1,3,1
+48,Male,Hungary,asymptomatic,120.0,260.0,0,normal,115.0,0,2.0,flat,unknown,1,0,45-54,66.9,high,elevated,1,1,2,2
+48,Male,Hungary,asymptomatic,160.0,268.0,0,normal,103.0,1,1.0,flat,unknown,1,0,45-54,59.9,high,stage 2,1,1,3,3
+49,Female,Hungary,non-anginal,160.0,180.0,0,normal,156.0,0,1.0,flat,unknown,1,0,45-54,91.2,desirable,stage 2,1,0,1,1
+49,Male,Hungary,non-anginal,115.0,265.0,0,normal,175.0,0,0.0,unknown,unknown,1,0,45-54,102.3,high,normal,0,0,2,0
+49,Male,Hungary,asymptomatic,130.0,206.0,0,normal,170.0,0,0.0,unknown,unknown,1,0,45-54,99.4,borderline,stage 1,0,1,1,0
+50,Female,Hungary,non-anginal,140.0,288.0,0,normal,140.0,1,0.0,unknown,reversible defect,1,0,45-54,82.4,high,stage 2,0,0,2,2
+50,Male,Hungary,asymptomatic,145.0,264.0,0,normal,150.0,0,0.0,unknown,unknown,1,0,45-54,88.2,high,stage 2,0,1,3,0
+51,Female,Hungary,asymptomatic,160.0,303.0,0,normal,150.0,1,1.0,flat,unknown,1,0,45-54,88.8,high,stage 2,1,1,2,2
+52,Male,Hungary,asymptomatic,130.0,225.0,0,normal,120.0,1,2.0,flat,unknown,1,0,45-54,71.4,borderline,stage 1,1,1,1,3
+54,Male,Hungary,asymptomatic,125.0,216.0,0,normal,140.0,0,0.0,unknown,unknown,1,0,45-54,84.3,borderline,elevated,0,1,1,1
+54,Male,Hungary,asymptomatic,125.0,224.0,0,normal,122.0,0,2.0,flat,unknown,1,0,45-54,73.5,borderline,elevated,1,1,1,2
+55,Male,Hungary,asymptomatic,140.0,201.0,0,normal,130.0,1,3.0,flat,unknown,1,0,55-64,78.8,borderline,stage 2,1,1,3,3
+57,Male,Hungary,atypical angina,140.0,265.0,0,st-t abnormality,145.0,1,1.0,flat,unknown,1,0,55-64,89.0,high,stage 2,1,0,4,2
+58,Male,Hungary,non-anginal,130.0,213.0,0,st-t abnormality,140.0,0,0.0,unknown,fixed defect,1,0,55-64,86.4,borderline,stage 1,0,0,2,0
+59,Female,Hungary,asymptomatic,130.0,338.0,1,st-t abnormality,130.0,1,1.5,flat,unknown,1,0,55-64,80.7,high,stage 1,1,1,3,3
+60,Male,Hungary,asymptomatic,100.0,248.0,0,normal,125.0,0,1.0,flat,unknown,1,0,55-64,78.1,high,normal,1,1,3,2
+63,Male,Hungary,asymptomatic,150.0,223.0,0,normal,115.0,0,0.0,unknown,unknown,1,0,55-64,73.2,borderline,stage 2,0,1,3,1
+65,Male,Hungary,asymptomatic,140.0,306.0,1,normal,87.0,1,1.5,flat,unknown,1,0,65+,56.1,high,stage 2,1,1,5,3
+32,Male,Hungary,asymptomatic,118.0,529.0,0,normal,130.0,0,0.0,unknown,unknown,1,0,<45,69.1,high,normal,0,1,2,1
+38,Male,Hungary,asymptomatic,110.0,244.0,0,normal,150.0,1,1.0,flat,unknown,1,1,<45,82.4,unknown,normal,1,1,1,3
+39,Male,Hungary,asymptomatic,110.0,280.0,0,normal,150.0,0,0.0,unknown,fixed defect,1,0,<45,82.9,high,normal,0,1,2,1
+40,Female,Hungary,asymptomatic,150.0,392.0,0,normal,130.0,0,2.0,flat,fixed defect,1,0,<45,72.2,high,stage 2,1,1,2,2
+43,Male,Hungary,typical angina,120.0,291.0,0,st-t abnormality,155.0,0,0.0,unknown,unknown,1,0,<45,87.6,high,elevated,0,0,2,0
+45,Male,Hungary,asymptomatic,130.0,219.0,0,st-t abnormality,130.0,1,1.0,flat,unknown,1,0,45-54,74.3,borderline,stage 1,1,1,1,3
+46,Male,Hungary,asymptomatic,120.0,231.0,0,normal,115.0,1,0.0,unknown,unknown,1,0,45-54,66.1,borderline,elevated,0,1,1,2
+46,Male,Hungary,asymptomatic,130.0,222.0,0,normal,112.0,0,0.0,unknown,unknown,1,0,45-54,64.4,borderline,stage 1,0,1,1,1
+48,Male,Hungary,asymptomatic,122.0,275.0,1,st-t abnormality,150.0,1,2.0,downsloping,unknown,1,0,45-54,87.2,high,elevated,1,1,3,2
+48,Male,Hungary,asymptomatic,160.0,193.0,0,normal,102.0,1,3.0,flat,unknown,1,0,45-54,59.3,desirable,stage 2,1,1,2,3
+48,Male,Hungary,asymptomatic,160.0,329.0,0,normal,92.0,1,1.5,flat,unknown,1,0,45-54,53.5,high,stage 2,1,1,3,3
+48,Male,Hungary,asymptomatic,160.0,355.0,0,normal,99.0,1,2.0,flat,unknown,1,0,45-54,57.6,high,stage 2,1,1,3,3
+50,Male,Hungary,asymptomatic,130.0,233.0,0,normal,121.0,1,2.0,flat,reversible defect,1,0,45-54,71.2,borderline,stage 1,1,1,1,3
+52,Male,Hungary,asymptomatic,120.0,182.0,0,normal,150.0,0,0.0,unknown,unknown,1,0,45-54,89.3,desirable,elevated,0,1,1,0
+52,Male,Hungary,asymptomatic,170.0,244.0,0,normal,126.0,1,1.5,flat,unknown,1,1,45-54,75.0,unknown,stage 2,1,1,2,3
+53,Male,Hungary,asymptomatic,120.0,246.0,0,normal,116.0,1,0.0,unknown,unknown,1,0,45-54,69.5,high,elevated,0,1,2,2
+54,Male,Hungary,non-anginal,120.0,237.0,0,normal,150.0,1,1.5,unknown,reversible defect,1,0,45-54,90.4,borderline,elevated,1,0,1,2
+54,Male,Hungary,asymptomatic,130.0,242.0,0,normal,91.0,1,1.0,flat,unknown,1,0,45-54,54.8,high,stage 1,1,1,2,3
+54,Male,Hungary,asymptomatic,130.0,603.0,1,normal,125.0,1,1.0,flat,unknown,1,0,45-54,75.3,high,stage 1,1,1,3,3
+54,Male,Hungary,asymptomatic,140.0,244.0,0,normal,118.0,1,0.0,unknown,unknown,1,1,45-54,71.1,unknown,stage 2,0,1,2,2
+54,Male,Hungary,asymptomatic,200.0,198.0,0,normal,142.0,1,2.0,flat,unknown,1,0,45-54,85.5,desirable,stage 2,1,1,2,2
+55,Male,Hungary,asymptomatic,140.0,268.0,0,normal,128.0,1,1.5,flat,unknown,1,0,55-64,77.6,high,stage 2,1,1,4,3
+56,Male,Hungary,asymptomatic,150.0,213.0,1,normal,125.0,1,1.0,flat,unknown,1,0,55-64,76.2,borderline,stage 2,1,1,4,3
+57,Male,Hungary,asymptomatic,150.0,255.0,0,normal,92.0,1,3.0,flat,unknown,1,0,55-64,56.4,high,stage 2,1,1,4,3
+58,Male,Hungary,non-anginal,160.0,211.0,1,st-t abnormality,92.0,0,0.0,unknown,unknown,1,0,55-64,56.8,borderline,stage 2,0,0,4,1
+58,Male,Hungary,asymptomatic,130.0,263.0,0,normal,140.0,1,2.0,flat,unknown,1,0,55-64,86.4,high,stage 1,1,1,3,2
+41,Male,Hungary,asymptomatic,130.0,172.0,0,st-t abnormality,130.0,0,2.0,flat,unknown,1,0,<45,72.6,desirable,stage 1,1,1,1,2
+43,Male,Hungary,asymptomatic,120.0,175.0,0,normal,120.0,1,1.0,flat,reversible defect,1,0,<45,67.8,desirable,elevated,1,1,1,3
+44,Male,Hungary,atypical angina,150.0,288.0,0,normal,150.0,1,3.0,flat,unknown,1,0,<45,85.2,high,stage 2,1,0,3,2
+44,Male,Hungary,asymptomatic,130.0,290.0,0,normal,100.0,1,2.0,flat,unknown,1,0,<45,56.8,high,stage 1,1,1,2,3
+46,Male,Hungary,typical angina,140.0,272.0,1,normal,175.0,0,2.0,flat,unknown,1,0,45-54,100.6,high,stage 2,1,0,4,1
+47,Female,Hungary,non-anginal,135.0,248.0,1,normal,170.0,0,0.0,unknown,unknown,1,0,45-54,98.3,high,stage 1,0,0,2,0
+48,Female,Hungary,asymptomatic,138.0,214.0,0,normal,108.0,1,1.5,flat,unknown,1,0,45-54,62.8,borderline,stage 1,1,1,0,3
+49,Male,Hungary,asymptomatic,130.0,341.0,0,normal,120.0,1,1.0,flat,unknown,1,0,45-54,70.2,high,stage 1,1,1,2,3
+49,Male,Hungary,asymptomatic,140.0,234.0,0,normal,140.0,1,1.0,flat,unknown,1,0,45-54,81.9,borderline,stage 2,1,1,2,3
+51,Male,Hungary,non-anginal,135.0,160.0,0,normal,150.0,0,2.0,flat,unknown,1,0,45-54,88.8,desirable,stage 1,1,0,1,1
+52,Male,Hungary,asymptomatic,112.0,342.0,0,st-t abnormality,96.0,1,1.0,flat,unknown,1,0,45-54,57.1,high,normal,1,1,2,3
+52,Male,Hungary,asymptomatic,130.0,298.0,0,normal,110.0,1,1.0,flat,unknown,1,0,45-54,65.5,high,stage 1,1,1,2,3
+52,Male,Hungary,asymptomatic,140.0,404.0,0,normal,124.0,1,2.0,flat,unknown,1,0,45-54,73.8,high,stage 2,1,1,3,3
+52,Male,Hungary,asymptomatic,160.0,246.0,0,st-t abnormality,82.0,1,4.0,flat,unknown,1,0,45-54,48.8,high,stage 2,1,1,3,3
+53,Male,Hungary,non-anginal,145.0,518.0,0,normal,130.0,0,0.0,unknown,unknown,1,0,45-54,77.8,high,stage 2,0,0,3,1
+53,Male,Hungary,asymptomatic,180.0,285.0,0,st-t abnormality,120.0,1,1.5,flat,unknown,1,0,45-54,71.9,high,stage 2,1,1,3,3
+54,Male,Hungary,asymptomatic,140.0,216.0,0,normal,105.0,0,1.5,flat,unknown,1,0,45-54,63.3,borderline,stage 2,1,1,2,2
+55,Male,Hungary,typical angina,140.0,295.0,0,normal,136.0,0,0.0,unknown,unknown,1,0,55-64,82.4,high,stage 2,0,0,4,1
+55,Male,Hungary,atypical angina,160.0,292.0,1,normal,143.0,1,2.0,flat,unknown,1,0,55-64,86.7,high,stage 2,1,0,5,2
+55,Male,Hungary,asymptomatic,145.0,248.0,0,normal,96.0,1,2.0,flat,unknown,1,0,55-64,58.2,high,stage 2,1,1,4,3
+56,Female,Hungary,atypical angina,120.0,279.0,0,normal,150.0,0,1.0,flat,unknown,1,0,55-64,91.5,high,elevated,1,0,2,1
+56,Male,Hungary,asymptomatic,150.0,230.0,0,st-t abnormality,124.0,1,1.5,flat,unknown,1,0,55-64,75.6,borderline,stage 2,1,1,3,3
+56,Male,Hungary,asymptomatic,170.0,388.0,0,st-t abnormality,122.0,1,2.0,flat,unknown,1,0,55-64,74.4,high,stage 2,1,1,4,3
+58,Male,Hungary,atypical angina,136.0,164.0,0,st-t abnormality,99.0,1,2.0,flat,unknown,1,0,55-64,61.1,desirable,stage 1,1,0,2,3
+59,Male,Hungary,asymptomatic,130.0,244.0,0,normal,125.0,0,0.0,unknown,unknown,1,1,55-64,77.6,unknown,stage 1,0,1,2,1
+59,Male,Hungary,asymptomatic,140.0,264.0,1,lv hypertrophy,119.0,1,0.0,unknown,unknown,1,0,55-64,73.9,high,stage 2,0,1,5,2
+65,Male,Hungary,asymptomatic,170.0,263.0,1,normal,112.0,1,2.0,flat,unknown,1,0,65+,72.3,high,stage 2,1,1,5,3
+66,Male,Hungary,asymptomatic,140.0,244.0,0,normal,94.0,1,1.0,flat,unknown,1,1,65+,61.0,unknown,stage 2,1,1,3,3
+41,Male,Hungary,asymptomatic,120.0,336.0,0,normal,118.0,1,3.0,flat,unknown,1,0,<45,65.9,high,elevated,1,1,2,3
+43,Male,Hungary,asymptomatic,140.0,288.0,0,normal,135.0,1,2.0,flat,unknown,1,0,<45,76.3,high,stage 2,1,1,3,3
+44,Male,Hungary,asymptomatic,135.0,491.0,0,normal,135.0,0,0.0,unknown,unknown,1,0,<45,76.7,high,stage 1,0,1,2,1
+47,Female,Hungary,asymptomatic,120.0,205.0,0,normal,98.0,1,2.0,flat,fixed defect,1,0,45-54,56.6,borderline,elevated,1,1,0,3
+47,Male,Hungary,asymptomatic,160.0,291.0,0,st-t abnormality,158.0,1,3.0,flat,unknown,1,0,45-54,91.3,high,stage 2,1,1,3,2
+49,Male,Hungary,asymptomatic,128.0,212.0,0,normal,96.0,1,0.0,unknown,unknown,1,0,45-54,56.1,borderline,elevated,0,1,1,2
+49,Male,Hungary,asymptomatic,150.0,222.0,0,normal,122.0,0,2.0,flat,unknown,1,0,45-54,71.3,borderline,stage 2,1,1,2,2
+50,Male,Hungary,asymptomatic,140.0,231.0,0,st-t abnormality,140.0,1,5.0,flat,unknown,1,0,45-54,82.4,borderline,stage 2,1,1,2,3
+50,Male,Hungary,asymptomatic,140.0,341.0,0,st-t abnormality,125.0,1,2.5,flat,unknown,1,0,45-54,73.5,high,stage 2,1,1,3,3
+52,Male,Hungary,asymptomatic,140.0,266.0,0,normal,134.0,1,2.0,flat,unknown,1,0,45-54,79.8,high,stage 2,1,1,3,3
+52,Male,Hungary,asymptomatic,160.0,331.0,0,normal,94.0,1,2.5,unknown,unknown,1,0,45-54,56.0,high,stage 2,1,1,3,3
+54,Female,Hungary,non-anginal,130.0,294.0,0,st-t abnormality,100.0,1,0.0,flat,unknown,1,0,45-54,60.2,high,stage 1,0,0,1,2
+56,Male,Hungary,asymptomatic,155.0,342.0,1,normal,150.0,1,3.0,flat,unknown,1,0,55-64,91.5,high,stage 2,1,1,5,2
+58,Female,Hungary,atypical angina,180.0,393.0,0,normal,110.0,1,1.0,flat,reversible defect,1,0,55-64,67.9,high,stage 2,1,0,3,3
+65,Male,Hungary,asymptomatic,130.0,275.0,0,st-t abnormality,115.0,1,1.0,flat,unknown,1,0,65+,74.2,high,stage 1,1,1,3,3
+32,Male,Switzerland,typical angina,95.0,240.0,0,normal,127.0,0,0.7,upsloping,unknown,1,1,<45,67.6,unknown,normal,1,0,1,2
+34,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,154.0,0,0.2,upsloping,unknown,1,1,<45,82.8,unknown,normal,1,1,1,2
+35,Male,Switzerland,asymptomatic,125.0,240.0,0,normal,130.0,1,0.3,unknown,reversible defect,1,1,<45,70.3,unknown,elevated,1,1,1,3
+36,Male,Switzerland,asymptomatic,110.0,240.0,0,normal,125.0,1,1.0,flat,fixed defect,1,1,<45,67.9,unknown,normal,1,1,1,3
+38,Female,Switzerland,asymptomatic,105.0,240.0,0,normal,166.0,0,2.8,upsloping,unknown,1,1,<45,91.2,unknown,normal,1,1,0,1
+38,Female,Switzerland,asymptomatic,110.0,240.0,0,normal,156.0,0,0.0,flat,normal,1,1,<45,85.7,unknown,normal,0,1,0,0
+38,Male,Switzerland,non-anginal,100.0,240.0,0,normal,179.0,0,-1.1,upsloping,unknown,0,1,<45,98.4,unknown,normal,0,0,1,0
+38,Male,Switzerland,non-anginal,115.0,240.0,0,normal,128.0,1,0.0,flat,reversible defect,1,1,<45,70.3,unknown,normal,0,0,1,2
+38,Male,Switzerland,asymptomatic,135.0,240.0,0,normal,150.0,0,0.0,unknown,normal,1,1,<45,82.4,unknown,stage 1,0,1,1,1
+38,Male,Switzerland,asymptomatic,150.0,240.0,0,normal,120.0,1,0.3,unknown,normal,1,1,<45,65.9,unknown,stage 2,1,1,2,3
+40,Male,Switzerland,asymptomatic,95.0,240.0,0,st-t abnormality,144.0,0,0.0,upsloping,unknown,1,1,<45,80.0,unknown,normal,0,1,1,1
+41,Male,Switzerland,asymptomatic,125.0,240.0,0,normal,176.0,0,1.6,upsloping,unknown,1,1,<45,98.3,unknown,elevated,1,1,1,1
+42,Male,Switzerland,asymptomatic,105.0,240.0,0,normal,128.0,1,-1.5,downsloping,unknown,1,1,<45,71.9,unknown,normal,0,1,1,2
+42,Male,Switzerland,asymptomatic,145.0,240.0,0,normal,99.0,1,0.0,flat,unknown,1,1,<45,55.6,unknown,stage 2,0,1,2,2
+43,Male,Switzerland,asymptomatic,100.0,240.0,0,normal,122.0,0,1.5,downsloping,unknown,1,1,<45,68.9,unknown,normal,1,1,1,2
+43,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,145.0,1,2.0,flat,reversible defect,1,1,<45,81.9,unknown,normal,1,1,1,3
+43,Male,Switzerland,asymptomatic,140.0,240.0,0,st-t abnormality,140.0,1,0.5,upsloping,reversible defect,1,1,<45,79.1,unknown,stage 2,1,1,2,3
+45,Male,Switzerland,non-anginal,110.0,240.0,0,normal,138.0,0,-0.1,upsloping,unknown,0,1,45-54,78.9,unknown,normal,0,0,1,1
+46,Male,Switzerland,asymptomatic,100.0,240.0,0,st-t abnormality,133.0,0,-2.6,flat,unknown,1,1,45-54,76.4,unknown,normal,0,1,1,1
+46,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,113.0,1,1.5,flat,reversible defect,1,1,45-54,64.9,unknown,normal,1,1,1,3
+47,Male,Switzerland,non-anginal,110.0,240.0,0,normal,120.0,1,0.0,unknown,normal,1,1,45-54,69.4,unknown,normal,0,0,1,2
+47,Male,Switzerland,non-anginal,155.0,240.0,0,normal,118.0,1,1.0,flat,normal,1,1,45-54,68.2,unknown,stage 2,1,0,2,3
+47,Male,Switzerland,asymptomatic,110.0,240.0,0,st-t abnormality,149.0,0,2.1,upsloping,unknown,1,1,45-54,86.1,unknown,normal,1,1,1,1
+47,Male,Switzerland,asymptomatic,160.0,240.0,0,normal,124.0,1,0.0,flat,reversible defect,1,1,45-54,71.7,unknown,stage 2,0,1,2,2
+48,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,128.0,0,0.0,flat,fixed defect,1,1,45-54,74.4,unknown,normal,0,1,1,1
+50,Female,Switzerland,asymptomatic,160.0,240.0,0,normal,110.0,0,0.0,unknown,normal,1,1,45-54,64.7,unknown,stage 2,0,1,1,1
+50,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,120.0,1,0.5,flat,fixed defect,1,1,45-54,70.6,unknown,normal,1,1,1,3
+50,Male,Switzerland,asymptomatic,120.0,240.0,0,st-t abnormality,156.0,1,0.0,upsloping,fixed defect,1,1,45-54,91.8,unknown,elevated,0,1,1,1
+50,Male,Switzerland,asymptomatic,145.0,240.0,0,normal,139.0,1,0.7,flat,unknown,1,1,45-54,81.8,unknown,stage 2,1,1,2,3
+51,Female,Switzerland,asymptomatic,120.0,240.0,0,normal,127.0,1,1.5,upsloping,unknown,1,1,45-54,75.1,unknown,elevated,1,1,0,3
+51,Male,Switzerland,asymptomatic,110.0,240.0,0,normal,92.0,0,0.0,flat,unknown,1,1,45-54,54.4,unknown,normal,0,1,1,1
+51,Male,Switzerland,asymptomatic,120.0,240.0,1,normal,104.0,0,0.0,flat,normal,1,1,45-54,61.5,unknown,elevated,0,1,2,1
+51,Male,Switzerland,asymptomatic,130.0,240.0,0,normal,170.0,0,-0.7,upsloping,unknown,1,1,45-54,100.6,unknown,stage 1,0,1,1,0
+51,Male,Switzerland,asymptomatic,130.0,240.0,0,st-t abnormality,163.0,0,0.0,unknown,reversible defect,1,1,45-54,96.4,unknown,stage 1,0,1,1,0
+51,Male,Switzerland,asymptomatic,140.0,240.0,0,normal,60.0,0,0.0,flat,normal,1,1,45-54,35.5,unknown,stage 2,0,1,2,1
+51,Male,Switzerland,asymptomatic,95.0,240.0,0,normal,126.0,0,2.2,flat,unknown,1,1,45-54,74.6,unknown,normal,1,1,1,2
+52,Male,Switzerland,asymptomatic,130.0,240.0,0,normal,120.0,0,0.0,flat,reversible defect,1,1,45-54,71.4,unknown,stage 1,0,1,1,1
+52,Male,Switzerland,asymptomatic,135.0,240.0,0,normal,128.0,1,2.0,flat,reversible defect,1,1,45-54,76.2,unknown,stage 1,1,1,1,3
+52,Male,Switzerland,asymptomatic,165.0,240.0,0,normal,122.0,1,1.0,upsloping,reversible defect,1,1,45-54,72.6,unknown,stage 2,1,1,2,3
+52,Male,Switzerland,asymptomatic,95.0,240.0,0,normal,82.0,1,0.3,unknown,unknown,1,1,45-54,48.8,unknown,normal,1,1,1,3
+53,Male,Switzerland,atypical angina,120.0,240.0,0,normal,95.0,0,0.0,flat,normal,1,1,45-54,56.9,unknown,elevated,0,0,1,1
+53,Male,Switzerland,atypical angina,130.0,240.0,0,st-t abnormality,120.0,0,0.7,downsloping,unknown,0,1,45-54,71.9,unknown,stage 1,1,0,1,2
+53,Male,Switzerland,non-anginal,105.0,240.0,0,normal,115.0,0,0.0,flat,reversible defect,1,1,45-54,68.9,unknown,normal,0,0,1,1
+53,Male,Switzerland,non-anginal,160.0,240.0,0,lv hypertrophy,122.0,1,0.0,unknown,reversible defect,1,1,45-54,73.1,unknown,stage 2,0,0,2,2
+53,Male,Switzerland,asymptomatic,120.0,240.0,0,normal,120.0,0,0.0,flat,reversible defect,1,1,45-54,71.9,unknown,elevated,0,1,1,1
+53,Male,Switzerland,asymptomatic,125.0,240.0,0,normal,120.0,0,1.5,upsloping,unknown,1,1,45-54,71.9,unknown,elevated,1,1,1,2
+53,Male,Switzerland,asymptomatic,130.0,240.0,0,lv hypertrophy,135.0,1,1.0,flat,reversible defect,1,1,45-54,80.8,unknown,stage 1,1,1,1,3
+53,Male,Switzerland,asymptomatic,80.0,240.0,0,normal,141.0,1,2.0,downsloping,unknown,0,1,45-54,84.4,unknown,normal,1,1,1,3
+54,Male,Switzerland,asymptomatic,120.0,240.0,0,normal,155.0,0,0.0,flat,reversible defect,1,1,45-54,93.4,unknown,elevated,0,1,1,0
+54,Male,Switzerland,asymptomatic,130.0,240.0,0,normal,110.0,1,3.0,flat,reversible defect,1,1,45-54,66.3,unknown,stage 1,1,1,1,3
+54,Male,Switzerland,asymptomatic,180.0,240.0,0,normal,150.0,0,1.5,flat,reversible defect,1,1,45-54,90.4,unknown,stage 2,1,1,2,1
+55,Male,Switzerland,atypical angina,140.0,240.0,0,st-t abnormality,150.0,0,0.2,upsloping,unknown,0,1,55-64,90.9,unknown,stage 2,1,0,3,1
+55,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,155.0,0,0.1,flat,unknown,1,1,55-64,93.9,unknown,normal,1,1,2,1
+55,Male,Switzerland,asymptomatic,120.0,240.0,0,st-t abnormality,92.0,0,0.3,upsloping,reversible defect,1,1,55-64,55.8,unknown,elevated,1,1,2,2
+55,Male,Switzerland,asymptomatic,140.0,240.0,0,normal,83.0,0,0.0,flat,reversible defect,1,1,55-64,50.3,unknown,stage 2,0,1,3,1
+56,Male,Switzerland,non-anginal,120.0,240.0,0,normal,97.0,0,0.0,flat,reversible defect,0,1,55-64,59.1,unknown,elevated,0,0,2,1
+56,Male,Switzerland,non-anginal,125.0,240.0,0,normal,98.0,0,-2.0,flat,reversible defect,1,1,55-64,59.8,unknown,elevated,0,0,2,1
+56,Male,Switzerland,non-anginal,155.0,240.0,0,st-t abnormality,99.0,0,0.0,flat,normal,1,1,55-64,60.4,unknown,stage 2,0,0,3,1
+56,Male,Switzerland,asymptomatic,115.0,240.0,0,st-t abnormality,82.0,0,-1.0,upsloping,unknown,1,1,55-64,50.0,unknown,normal,0,1,2,1
+56,Male,Switzerland,asymptomatic,120.0,240.0,0,st-t abnormality,100.0,1,-1.0,downsloping,reversible defect,1,1,55-64,61.0,unknown,elevated,0,1,2,2
+56,Male,Switzerland,asymptomatic,120.0,240.0,0,st-t abnormality,148.0,0,0.0,flat,unknown,1,1,55-64,90.2,unknown,elevated,0,1,2,0
+56,Male,Switzerland,asymptomatic,125.0,240.0,1,normal,103.0,1,1.0,flat,reversible defect,1,1,55-64,62.8,unknown,elevated,1,1,3,3
+56,Male,Switzerland,asymptomatic,140.0,240.0,0,normal,121.0,1,1.8,upsloping,unknown,1,1,55-64,73.8,unknown,stage 2,1,1,3,3
+57,Male,Switzerland,non-anginal,105.0,240.0,0,normal,148.0,0,0.3,flat,unknown,1,1,55-64,90.8,unknown,normal,1,0,2,1
+57,Male,Switzerland,asymptomatic,110.0,240.0,0,st-t abnormality,131.0,1,1.4,upsloping,unknown,1,1,55-64,80.4,unknown,normal,1,1,2,3
+57,Male,Switzerland,asymptomatic,140.0,240.0,0,normal,120.0,1,2.0,flat,fixed defect,1,1,55-64,73.6,unknown,stage 2,1,1,3,3
+57,Male,Switzerland,asymptomatic,140.0,240.0,0,normal,100.0,1,0.0,unknown,fixed defect,1,1,55-64,61.3,unknown,stage 2,0,1,3,2
+57,Male,Switzerland,asymptomatic,160.0,240.0,0,normal,98.0,1,2.0,flat,reversible defect,1,1,55-64,60.1,unknown,stage 2,1,1,3,3
+57,Male,Switzerland,asymptomatic,95.0,240.0,0,normal,182.0,0,0.7,downsloping,unknown,1,1,55-64,111.7,unknown,normal,1,1,2,1
+58,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,138.0,0,0.5,upsloping,unknown,1,1,55-64,85.2,unknown,normal,1,1,2,1
+58,Male,Switzerland,asymptomatic,130.0,240.0,0,st-t abnormality,100.0,1,1.0,flat,fixed defect,1,1,55-64,61.7,unknown,stage 1,1,1,2,3
+58,Male,Switzerland,asymptomatic,170.0,240.0,0,st-t abnormality,105.0,1,0.0,unknown,normal,1,1,55-64,64.8,unknown,stage 2,0,1,3,2
+59,Male,Switzerland,non-anginal,125.0,240.0,0,normal,175.0,0,2.6,flat,unknown,1,1,55-64,108.7,unknown,elevated,1,0,2,1
+59,Male,Switzerland,asymptomatic,110.0,240.0,0,normal,94.0,0,0.0,unknown,fixed defect,1,1,55-64,58.4,unknown,normal,0,1,2,1
+59,Male,Switzerland,asymptomatic,120.0,240.0,0,normal,115.0,0,0.0,flat,normal,1,1,55-64,71.4,unknown,elevated,0,1,2,1
+59,Male,Switzerland,asymptomatic,125.0,240.0,0,normal,119.0,1,0.9,upsloping,unknown,1,1,55-64,73.9,unknown,elevated,1,1,2,3
+59,Male,Switzerland,asymptomatic,135.0,240.0,0,normal,115.0,1,1.0,flat,reversible defect,1,1,55-64,71.4,unknown,stage 1,1,1,2,3
+60,Male,Switzerland,non-anginal,115.0,240.0,0,normal,143.0,0,2.4,upsloping,unknown,1,1,55-64,89.4,unknown,normal,1,0,2,1
+60,Male,Switzerland,asymptomatic,125.0,240.0,0,normal,110.0,0,0.1,upsloping,unknown,1,1,55-64,68.8,unknown,elevated,1,1,2,2
+60,Male,Switzerland,asymptomatic,130.0,240.0,0,st-t abnormality,130.0,1,1.1,downsloping,unknown,1,1,55-64,81.2,unknown,stage 1,1,1,2,3
+60,Male,Switzerland,asymptomatic,135.0,240.0,0,normal,63.0,1,0.5,upsloping,reversible defect,1,1,55-64,39.4,unknown,stage 1,1,1,2,3
+60,Male,Switzerland,asymptomatic,160.0,240.0,0,st-t abnormality,99.0,1,0.5,flat,reversible defect,1,1,55-64,61.9,unknown,stage 2,1,1,3,3
+60,Male,Switzerland,asymptomatic,160.0,240.0,0,normal,149.0,0,0.4,flat,unknown,1,1,55-64,93.1,unknown,stage 2,1,1,3,1
+61,Male,Switzerland,non-anginal,200.0,240.0,0,st-t abnormality,70.0,0,0.0,unknown,normal,1,1,55-64,44.0,unknown,stage 2,0,0,3,1
+61,Male,Switzerland,asymptomatic,105.0,240.0,0,normal,110.0,1,1.5,upsloping,unknown,1,1,55-64,69.2,unknown,normal,1,1,2,3
+61,Male,Switzerland,asymptomatic,110.0,240.0,0,normal,113.0,0,1.4,flat,unknown,1,1,55-64,71.1,unknown,normal,1,1,2,2
+61,Male,Switzerland,asymptomatic,125.0,240.0,0,normal,105.0,1,0.0,downsloping,reversible defect,1,1,55-64,66.0,unknown,elevated,0,1,2,2
+61,Male,Switzerland,asymptomatic,130.0,240.0,0,lv hypertrophy,115.0,0,0.0,flat,reversible defect,1,1,55-64,72.3,unknown,stage 1,0,1,2,1
+61,Male,Switzerland,asymptomatic,130.0,240.0,0,normal,77.0,0,2.5,flat,unknown,1,1,55-64,48.4,unknown,stage 1,1,1,2,2
+61,Male,Switzerland,asymptomatic,150.0,240.0,0,normal,105.0,1,0.0,flat,reversible defect,1,1,55-64,66.0,unknown,stage 2,0,1,3,2
+61,Male,Switzerland,asymptomatic,150.0,240.0,0,normal,117.0,1,2.0,flat,reversible defect,1,1,55-64,73.6,unknown,stage 2,1,1,3,3
+61,Male,Switzerland,asymptomatic,160.0,240.0,1,st-t abnormality,145.0,0,1.0,flat,reversible defect,1,1,55-64,91.2,unknown,stage 2,1,1,4,1
+62,Female,Switzerland,typical angina,140.0,240.0,0,normal,143.0,0,0.0,unknown,normal,1,1,55-64,90.5,unknown,stage 2,0,0,2,0
+62,Female,Switzerland,asymptomatic,120.0,240.0,0,st-t abnormality,123.0,1,1.7,downsloping,unknown,1,1,55-64,77.8,unknown,elevated,1,1,1,3
+62,Male,Switzerland,typical angina,120.0,240.0,0,lv hypertrophy,134.0,0,-0.8,flat,unknown,1,1,55-64,84.8,unknown,elevated,0,0,2,1
+62,Male,Switzerland,non-anginal,160.0,240.0,0,normal,72.0,1,0.0,flat,normal,1,1,55-64,45.6,unknown,stage 2,0,0,3,2
+62,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,128.0,1,2.5,downsloping,unknown,1,1,55-64,81.0,unknown,normal,1,1,2,3
+62,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,72.0,1,-0.5,flat,normal,1,1,55-64,45.6,unknown,normal,0,1,2,2
+62,Male,Switzerland,asymptomatic,150.0,240.0,0,st-t abnormality,78.0,0,2.0,flat,reversible defect,1,1,55-64,49.4,unknown,stage 2,1,1,3,2
+63,Male,Switzerland,asymptomatic,100.0,240.0,0,normal,109.0,0,-0.9,flat,unknown,1,1,55-64,69.4,unknown,normal,0,1,2,1
+63,Male,Switzerland,asymptomatic,140.0,240.0,0,lv hypertrophy,149.0,0,2.0,upsloping,unknown,1,1,55-64,94.9,unknown,stage 2,1,1,3,1
+63,Male,Switzerland,asymptomatic,150.0,240.0,0,normal,86.0,1,2.0,flat,unknown,1,1,55-64,54.8,unknown,stage 2,1,1,3,3
+63,Male,Switzerland,asymptomatic,150.0,240.0,0,st-t abnormality,154.0,0,3.7,upsloping,unknown,1,1,55-64,98.1,unknown,stage 2,1,1,3,1
+63,Male,Switzerland,asymptomatic,185.0,240.0,0,normal,98.0,1,0.0,upsloping,reversible defect,1,1,55-64,62.4,unknown,stage 2,0,1,3,2
+64,Female,Switzerland,asymptomatic,200.0,240.0,0,normal,140.0,1,1.0,flat,normal,1,1,55-64,89.7,unknown,stage 2,1,1,2,2
+64,Female,Switzerland,asymptomatic,95.0,240.0,0,normal,145.0,0,1.1,downsloping,unknown,1,1,55-64,92.9,unknown,normal,1,1,1,1
+64,Male,Switzerland,asymptomatic,110.0,240.0,0,normal,114.0,1,1.3,downsloping,unknown,1,1,55-64,73.1,unknown,normal,1,1,2,3
+65,Male,Switzerland,asymptomatic,115.0,240.0,0,normal,93.0,1,0.0,flat,reversible defect,1,1,65+,60.0,unknown,normal,0,1,2,2
+65,Male,Switzerland,asymptomatic,145.0,240.0,0,st-t abnormality,67.0,0,0.3,unknown,fixed defect,1,1,65+,43.2,unknown,stage 2,1,1,3,2
+65,Male,Switzerland,asymptomatic,155.0,240.0,0,normal,154.0,0,1.0,upsloping,unknown,0,1,65+,99.4,unknown,stage 2,1,1,3,1
+65,Male,Switzerland,asymptomatic,160.0,240.0,1,st-t abnormality,122.0,0,0.3,unknown,reversible defect,1,1,65+,78.7,unknown,stage 2,1,1,4,2
+66,Female,Switzerland,asymptomatic,155.0,240.0,0,normal,90.0,0,0.0,unknown,reversible defect,1,1,65+,58.4,unknown,stage 2,0,1,2,1
+66,Male,Switzerland,asymptomatic,150.0,240.0,0,normal,108.0,1,2.0,flat,reversible defect,1,1,65+,70.1,unknown,stage 2,1,1,3,3
+67,Male,Switzerland,typical angina,145.0,240.0,0,lv hypertrophy,125.0,0,0.0,flat,normal,1,1,65+,81.7,unknown,stage 2,0,0,3,1
+68,Male,Switzerland,asymptomatic,135.0,240.0,0,st-t abnormality,120.0,1,0.0,upsloping,reversible defect,1,1,65+,78.9,unknown,stage 1,0,1,2,2
+68,Male,Switzerland,asymptomatic,145.0,240.0,0,normal,136.0,0,1.8,upsloping,unknown,1,1,65+,89.5,unknown,stage 2,1,1,3,1
+69,Male,Switzerland,asymptomatic,135.0,240.0,0,normal,130.0,0,0.0,flat,fixed defect,1,1,65+,86.1,unknown,stage 1,0,1,2,0
+70,Male,Switzerland,asymptomatic,115.0,240.0,0,st-t abnormality,92.0,1,0.0,flat,reversible defect,1,1,65+,61.3,unknown,normal,0,1,2,2
+70,Male,Switzerland,asymptomatic,140.0,240.0,1,normal,157.0,1,2.0,flat,reversible defect,1,1,65+,104.7,unknown,stage 2,1,1,4,2
+72,Male,Switzerland,non-anginal,160.0,240.0,0,lv hypertrophy,114.0,0,1.6,flat,unknown,0,1,65+,77.0,unknown,stage 2,1,0,3,2
+73,Female,Switzerland,non-anginal,160.0,240.0,0,st-t abnormality,121.0,0,0.0,upsloping,normal,1,1,65+,82.3,unknown,stage 2,0,0,2,1
+74,Male,Switzerland,atypical angina,145.0,240.0,0,st-t abnormality,123.0,0,1.3,upsloping,unknown,1,1,65+,84.2,unknown,stage 2,1,0,3,2
+63,Male,VA Long Beach,asymptomatic,140.0,260.0,0,st-t abnormality,112.0,1,3.0,flat,unknown,1,0,55-64,71.3,high,stage 2,1,1,4,3
+44,Male,VA Long Beach,asymptomatic,130.0,209.0,0,st-t abnormality,127.0,0,0.0,unknown,unknown,0,0,<45,72.2,borderline,stage 1,0,1,1,1
+60,Male,VA Long Beach,asymptomatic,132.0,218.0,0,st-t abnormality,140.0,1,1.5,downsloping,unknown,1,0,55-64,87.5,borderline,stage 1,1,1,2,2
+55,Male,VA Long Beach,asymptomatic,142.0,228.0,0,st-t abnormality,149.0,1,2.5,upsloping,unknown,1,0,55-64,90.3,borderline,stage 2,1,1,3,2
+66,Male,VA Long Beach,non-anginal,110.0,213.0,1,lv hypertrophy,99.0,1,1.3,flat,unknown,0,0,65+,64.3,borderline,normal,1,0,3,3
+66,Male,VA Long Beach,non-anginal,120.0,229.0,0,st-t abnormality,120.0,0,-0.5,upsloping,unknown,0,1,65+,77.9,unknown,elevated,0,0,2,1
+65,Male,VA Long Beach,asymptomatic,150.0,236.0,1,st-t abnormality,105.0,1,0.0,unknown,unknown,1,0,65+,67.7,borderline,stage 2,0,1,4,2
+60,Male,VA Long Beach,non-anginal,180.0,229.0,0,st-t abnormality,140.0,1,1.5,flat,unknown,0,1,55-64,87.5,unknown,stage 2,1,0,3,2
+60,Male,VA Long Beach,non-anginal,120.0,229.0,0,normal,141.0,1,2.0,upsloping,unknown,1,1,55-64,88.1,unknown,elevated,1,0,2,2
+60,Male,VA Long Beach,atypical angina,160.0,267.0,1,st-t abnormality,157.0,0,0.5,flat,unknown,1,0,55-64,98.1,high,stage 2,1,0,5,1
+56,Male,VA Long Beach,atypical angina,126.0,166.0,0,st-t abnormality,140.0,0,0.0,unknown,unknown,0,0,55-64,85.4,desirable,elevated,0,0,2,0
+59,Male,VA Long Beach,asymptomatic,140.0,229.0,0,st-t abnormality,117.0,1,1.0,flat,unknown,1,1,55-64,72.7,unknown,stage 2,1,1,3,3
+62,Male,VA Long Beach,asymptomatic,110.0,229.0,0,normal,120.0,1,0.5,flat,normal,1,1,55-64,75.9,unknown,normal,1,1,2,3
+57,Male,VA Long Beach,asymptomatic,128.0,229.0,1,st-t abnormality,148.0,1,1.0,flat,unknown,1,1,55-64,90.8,unknown,elevated,1,1,3,2
+62,Male,VA Long Beach,asymptomatic,120.0,220.0,0,st-t abnormality,86.0,0,0.0,unknown,unknown,0,0,55-64,54.4,borderline,elevated,0,1,2,1
+63,Male,VA Long Beach,asymptomatic,170.0,177.0,0,normal,84.0,1,2.5,downsloping,unknown,1,0,55-64,53.5,desirable,stage 2,1,1,3,3
+46,Male,VA Long Beach,asymptomatic,110.0,236.0,0,normal,125.0,1,2.0,flat,unknown,1,0,45-54,71.8,borderline,normal,1,1,1,3
+63,Male,VA Long Beach,asymptomatic,126.0,229.0,0,st-t abnormality,120.0,0,1.5,downsloping,unknown,0,1,55-64,76.4,unknown,elevated,1,1,2,2
+60,Male,VA Long Beach,asymptomatic,152.0,229.0,0,st-t abnormality,118.0,1,0.0,unknown,reversible defect,0,1,55-64,73.8,unknown,stage 2,0,1,3,2
+58,Male,VA Long Beach,asymptomatic,116.0,229.0,0,normal,124.0,0,1.0,upsloping,unknown,1,1,55-64,76.5,unknown,normal,1,1,2,2
+64,Male,VA Long Beach,asymptomatic,120.0,229.0,1,st-t abnormality,106.0,0,2.0,flat,unknown,1,1,55-64,67.9,unknown,elevated,1,1,3,2
+63,Male,VA Long Beach,non-anginal,130.0,229.0,0,st-t abnormality,111.0,1,0.0,unknown,unknown,1,1,55-64,70.7,unknown,stage 1,0,0,2,2
+52,Male,VA Long Beach,non-anginal,128.0,229.0,0,st-t abnormality,180.0,0,3.0,upsloping,unknown,1,1,45-54,107.1,unknown,elevated,1,0,1,1
+69,Male,VA Long Beach,asymptomatic,130.0,229.0,1,st-t abnormality,129.0,0,1.0,flat,fixed defect,1,1,65+,85.4,unknown,stage 1,1,1,3,1
+60,Male,VA Long Beach,asymptomatic,130.0,186.0,1,st-t abnormality,140.0,1,0.5,flat,unknown,1,0,55-64,87.5,desirable,stage 1,1,1,3,2
+56,Male,VA Long Beach,asymptomatic,120.0,100.0,0,normal,120.0,1,1.5,flat,reversible defect,1,0,55-64,73.2,desirable,elevated,1,1,2,3
+77,Male,VA Long Beach,asymptomatic,124.0,171.0,0,st-t abnormality,110.0,1,2.0,upsloping,unknown,1,0,65+,76.9,desirable,elevated,1,1,2,3
+63,Male,VA Long Beach,asymptomatic,160.0,230.0,1,normal,105.0,1,1.0,flat,unknown,1,0,55-64,66.9,borderline,stage 2,1,1,4,3
+55,Male,VA Long Beach,non-anginal,130.0,229.0,0,normal,155.0,0,1.5,flat,unknown,1,1,55-64,93.9,unknown,stage 1,1,0,2,1
+52,Male,VA Long Beach,non-anginal,122.0,229.0,0,normal,110.0,1,2.0,downsloping,unknown,1,1,45-54,65.5,unknown,elevated,1,0,1,3
+64,Male,VA Long Beach,asymptomatic,144.0,229.0,0,st-t abnormality,122.0,1,1.0,flat,unknown,1,1,55-64,78.2,unknown,stage 2,1,1,3,3
+60,Male,VA Long Beach,asymptomatic,120.0,229.0,0,normal,133.0,1,2.0,upsloping,reversible defect,0,1,55-64,83.1,unknown,elevated,1,1,2,3
+59,Male,VA Long Beach,asymptomatic,154.0,229.0,0,st-t abnormality,131.0,1,1.5,unknown,unknown,0,1,55-64,81.4,unknown,stage 2,1,1,3,3
+61,Male,VA Long Beach,non-anginal,120.0,229.0,0,normal,80.0,1,0.0,flat,unknown,1,1,55-64,50.3,unknown,elevated,0,0,2,2
+40,Male,VA Long Beach,asymptomatic,125.0,229.0,1,normal,165.0,0,0.0,unknown,reversible defect,1,1,<45,91.7,unknown,elevated,0,1,2,0
+61,Male,VA Long Beach,asymptomatic,130.0,229.0,1,st-t abnormality,86.0,0,1.5,flat,reversible defect,1,1,55-64,54.1,unknown,stage 1,1,1,3,2
+41,Male,VA Long Beach,asymptomatic,104.0,229.0,0,st-t abnormality,111.0,0,0.0,unknown,unknown,0,1,<45,62.0,unknown,normal,0,1,1,1
+63,Male,VA Long Beach,asymptomatic,136.0,229.0,0,normal,84.0,1,0.0,unknown,reversible defect,1,1,55-64,53.5,unknown,stage 1,0,1,2,2
+59,Male,VA Long Beach,asymptomatic,122.0,233.0,0,normal,117.0,1,1.3,downsloping,unknown,1,0,55-64,72.7,borderline,elevated,1,1,2,3
+51,Male,VA Long Beach,asymptomatic,128.0,229.0,0,normal,107.0,0,0.0,unknown,unknown,0,1,45-54,63.3,unknown,elevated,0,1,1,1
+59,Male,VA Long Beach,non-anginal,130.0,229.0,0,normal,128.0,1,2.0,downsloping,unknown,1,1,55-64,79.5,unknown,stage 1,1,0,2,3
+42,Male,VA Long Beach,non-anginal,134.0,240.0,0,normal,160.0,0,0.0,unknown,unknown,0,0,<45,89.9,high,stage 1,0,0,2,0
+55,Male,VA Long Beach,non-anginal,120.0,229.0,0,st-t abnormality,125.0,1,2.5,flat,reversible defect,1,1,55-64,75.8,unknown,elevated,1,0,2,3
+62,Male,VA Long Beach,asymptomatic,152.0,153.0,0,st-t abnormality,97.0,1,1.6,upsloping,reversible defect,1,0,55-64,61.4,desirable,stage 2,1,1,3,3
+56,Male,VA Long Beach,atypical angina,124.0,224.0,1,normal,161.0,0,2.0,flat,unknown,0,0,55-64,98.2,borderline,elevated,1,0,3,1
+53,Male,VA Long Beach,asymptomatic,126.0,229.0,0,normal,106.0,0,0.0,unknown,unknown,1,1,45-54,63.5,unknown,elevated,0,1,1,1
+68,Male,VA Long Beach,asymptomatic,138.0,229.0,0,normal,130.0,1,3.0,flat,unknown,1,1,65+,85.5,unknown,stage 1,1,1,2,2
+53,Male,VA Long Beach,asymptomatic,154.0,229.0,0,st-t abnormality,140.0,1,1.5,flat,unknown,1,1,45-54,83.8,unknown,stage 2,1,1,2,3
+59,Male,VA Long Beach,asymptomatic,178.0,229.0,1,lv hypertrophy,120.0,1,0.0,unknown,reversible defect,1,1,55-64,74.5,unknown,stage 2,0,1,4,2
+61,Male,VA Long Beach,asymptomatic,110.0,229.0,0,normal,108.0,1,2.0,downsloping,unknown,1,1,55-64,67.9,unknown,normal,1,1,2,3
+57,Male,VA Long Beach,asymptomatic,130.0,311.0,0,st-t abnormality,148.0,1,2.0,flat,unknown,1,0,55-64,90.8,high,stage 1,1,1,3,2
+56,Male,VA Long Beach,non-anginal,170.0,229.0,0,lv hypertrophy,123.0,1,2.5,unknown,unknown,1,1,55-64,75.0,unknown,stage 2,1,0,3,3
+58,Male,VA Long Beach,atypical angina,126.0,229.0,1,normal,110.0,1,2.0,flat,unknown,1,1,55-64,67.9,unknown,elevated,1,0,3,3
+69,Male,VA Long Beach,non-anginal,140.0,229.0,0,st-t abnormality,118.0,0,2.5,downsloping,unknown,1,1,65+,78.1,unknown,stage 2,1,0,3,2
+67,Male,VA Long Beach,typical angina,142.0,270.0,1,normal,125.0,0,2.5,upsloping,unknown,1,0,65+,81.7,high,stage 2,1,0,5,2
+58,Male,VA Long Beach,asymptomatic,120.0,229.0,0,lv hypertrophy,106.0,1,1.5,downsloping,reversible defect,1,1,55-64,65.4,unknown,elevated,1,1,2,3
+55,Male,VA Long Beach,atypical angina,110.0,214.0,1,st-t abnormality,180.0,0,1.5,unknown,unknown,0,0,55-64,109.1,borderline,normal,1,0,3,1
+57,Male,VA Long Beach,asymptomatic,140.0,214.0,0,st-t abnormality,144.0,1,2.0,flat,fixed defect,1,0,55-64,88.3,borderline,stage 2,1,1,3,2
+54,Male,VA Long Beach,asymptomatic,136.0,220.0,0,normal,140.0,1,3.0,flat,unknown,1,0,45-54,84.3,borderline,stage 1,1,1,1,3
+72,Male,VA Long Beach,non-anginal,120.0,214.0,0,normal,102.0,1,1.0,flat,unknown,1,0,65+,68.9,borderline,elevated,1,0,2,3
+75,Male,VA Long Beach,asymptomatic,170.0,203.0,1,st-t abnormality,108.0,0,0.0,unknown,reversible defect,1,0,65+,74.5,borderline,stage 2,0,1,4,1
+49,Male,VA Long Beach,typical angina,130.0,229.0,0,st-t abnormality,145.0,0,3.0,flat,unknown,1,1,45-54,84.8,unknown,stage 1,1,0,1,2
+60,Male,VA Long Beach,asymptomatic,142.0,216.0,0,normal,110.0,1,2.5,flat,unknown,1,0,55-64,68.8,borderline,stage 2,1,1,3,3
+64,Female,VA Long Beach,asymptomatic,142.0,276.0,0,normal,140.0,1,1.0,flat,reversible defect,1,0,55-64,89.7,high,stage 2,1,1,3,2
+58,Male,VA Long Beach,asymptomatic,132.0,458.0,1,normal,69.0,0,1.0,downsloping,unknown,0,0,55-64,42.6,high,stage 1,1,1,4,2
+61,Male,VA Long Beach,asymptomatic,146.0,241.0,0,normal,148.0,1,3.0,downsloping,unknown,1,0,55-64,93.1,high,stage 2,1,1,4,2
+67,Male,VA Long Beach,asymptomatic,160.0,384.0,1,st-t abnormality,130.0,1,0.0,flat,unknown,1,0,65+,85.0,high,stage 2,0,1,5,1
+62,Male,VA Long Beach,asymptomatic,135.0,297.0,0,normal,130.0,1,1.0,flat,unknown,1,0,55-64,82.3,high,stage 1,1,1,3,3
+65,Male,VA Long Beach,asymptomatic,136.0,248.0,0,normal,140.0,1,4.0,downsloping,unknown,1,0,65+,90.3,high,stage 1,1,1,3,2
+63,Male,VA Long Beach,asymptomatic,130.0,308.0,0,normal,138.0,1,2.0,flat,unknown,1,0,55-64,87.9,high,stage 1,1,1,3,2
+69,Male,VA Long Beach,asymptomatic,140.0,208.0,0,st-t abnormality,140.0,1,2.0,unknown,unknown,1,0,65+,92.7,borderline,stage 2,1,1,3,2
+62,Male,VA Long Beach,asymptomatic,158.0,210.0,1,normal,112.0,1,3.0,downsloping,unknown,1,0,55-64,70.9,borderline,stage 2,1,1,4,3
+75,Male,VA Long Beach,asymptomatic,136.0,225.0,0,normal,112.0,1,3.0,flat,unknown,1,0,65+,77.2,borderline,stage 1,1,1,2,3
+40,Male,VA Long Beach,non-anginal,106.0,240.0,0,normal,80.0,1,0.0,unknown,reversible defect,0,0,<45,44.4,high,normal,0,0,2,2
+67,Male,VA Long Beach,asymptomatic,120.0,229.0,1,normal,150.0,0,1.5,downsloping,unknown,1,1,65+,98.0,unknown,elevated,1,1,3,1
+58,Male,VA Long Beach,asymptomatic,110.0,198.0,0,normal,110.0,0,0.0,unknown,unknown,1,0,55-64,67.9,desirable,normal,0,1,2,1
+63,Male,VA Long Beach,asymptomatic,160.0,267.0,1,st-t abnormality,88.0,1,2.0,unknown,unknown,1,0,55-64,56.1,high,stage 2,1,1,5,3
+62,Male,VA Long Beach,typical angina,112.0,258.0,0,st-t abnormality,150.0,1,1.5,unknown,unknown,1,0,55-64,94.9,high,normal,1,0,3,2
+43,Male,VA Long Beach,asymptomatic,122.0,229.0,0,normal,120.0,0,0.5,upsloping,unknown,1,1,<45,67.8,unknown,elevated,1,1,1,2
+63,Male,VA Long Beach,non-anginal,130.0,229.0,1,st-t abnormality,160.0,0,3.0,flat,unknown,0,1,55-64,101.9,unknown,stage 1,1,0,3,1
+68,Male,VA Long Beach,non-anginal,150.0,195.0,1,normal,132.0,0,0.0,unknown,fixed defect,1,0,65+,86.8,desirable,stage 2,0,0,4,0
+65,Male,VA Long Beach,asymptomatic,150.0,235.0,0,normal,120.0,1,1.5,flat,unknown,1,0,65+,77.4,borderline,stage 2,1,1,3,3
+48,Male,VA Long Beach,non-anginal,102.0,229.0,0,st-t abnormality,110.0,1,1.0,downsloping,unknown,1,1,45-54,64.0,unknown,normal,1,0,1,3
+63,Male,VA Long Beach,asymptomatic,96.0,305.0,0,st-t abnormality,121.0,1,1.0,upsloping,unknown,1,0,55-64,77.1,high,normal,1,1,3,3
+64,Male,VA Long Beach,asymptomatic,130.0,223.0,0,st-t abnormality,128.0,0,0.5,flat,unknown,0,0,55-64,82.1,borderline,stage 1,1,1,2,2
+61,Male,VA Long Beach,asymptomatic,120.0,282.0,0,st-t abnormality,135.0,1,4.0,downsloping,fixed defect,1,0,55-64,84.9,high,elevated,1,1,3,3
+50,Male,VA Long Beach,asymptomatic,144.0,349.0,0,lv hypertrophy,120.0,1,1.0,upsloping,reversible defect,1,0,45-54,70.6,high,stage 2,1,1,3,3
+59,Male,VA Long Beach,asymptomatic,124.0,229.0,0,normal,117.0,1,1.0,flat,unknown,1,1,55-64,72.7,unknown,elevated,1,1,2,3
+55,Male,VA Long Beach,asymptomatic,150.0,160.0,0,st-t abnormality,150.0,0,0.0,unknown,unknown,0,0,55-64,90.9,desirable,stage 2,0,1,3,0
+55,Male,VA Long Beach,asymptomatic,116.0,186.0,1,st-t abnormality,102.0,0,0.0,unknown,unknown,1,0,55-64,61.8,desirable,normal,0,1,3,1
+63,Male,VA Long Beach,asymptomatic,110.0,252.0,0,st-t abnormality,140.0,1,2.0,flat,unknown,1,0,55-64,89.2,high,normal,1,1,3,2
+59,Male,VA Long Beach,asymptomatic,125.0,222.0,0,normal,135.0,1,2.5,downsloping,unknown,1,0,55-64,83.9,borderline,elevated,1,1,2,3
+74,Male,VA Long Beach,asymptomatic,150.0,258.0,1,st-t abnormality,130.0,1,4.0,downsloping,unknown,1,0,65+,89.0,high,stage 2,1,1,5,2
+54,Male,VA Long Beach,asymptomatic,130.0,202.0,1,normal,112.0,1,2.0,flat,unknown,1,0,45-54,67.5,borderline,stage 1,1,1,2,3
+57,Male,VA Long Beach,asymptomatic,110.0,197.0,0,lv hypertrophy,100.0,0,0.0,unknown,unknown,0,0,55-64,61.3,desirable,normal,0,1,2,1
+76,Male,VA Long Beach,non-anginal,104.0,229.0,0,lv hypertrophy,120.0,0,3.5,downsloping,unknown,1,1,65+,83.3,unknown,normal,1,0,2,2
+54,Female,VA Long Beach,asymptomatic,138.0,274.0,0,normal,105.0,1,1.5,flat,unknown,1,0,45-54,63.3,high,stage 1,1,1,1,3
+70,Male,VA Long Beach,asymptomatic,170.0,192.0,0,st-t abnormality,129.0,1,3.0,downsloping,unknown,1,0,65+,86.0,desirable,stage 2,1,1,3,2
+61,Female,VA Long Beach,atypical angina,140.0,298.0,1,normal,120.0,1,0.0,unknown,reversible defect,0,0,55-64,75.5,high,stage 2,0,0,4,2
+48,Male,VA Long Beach,non-anginal,132.0,220.0,1,st-t abnormality,162.0,0,0.0,unknown,fixed defect,1,0,45-54,94.2,borderline,stage 1,0,0,2,0
+61,Male,VA Long Beach,typical angina,142.0,200.0,1,st-t abnormality,100.0,0,1.5,downsloping,unknown,1,0,55-64,62.9,borderline,stage 2,1,0,4,2
+66,Male,VA Long Beach,asymptomatic,112.0,261.0,0,normal,140.0,0,1.5,upsloping,unknown,1,0,65+,90.9,high,normal,1,1,3,1
+55,Male,VA Long Beach,asymptomatic,172.0,260.0,0,normal,73.0,0,2.0,unknown,unknown,1,0,55-64,44.2,high,stage 2,1,1,4,2
+62,Male,VA Long Beach,non-anginal,120.0,220.0,0,lv hypertrophy,86.0,0,0.0,unknown,unknown,0,0,55-64,54.4,borderline,elevated,0,0,2,1
+53,Male,VA Long Beach,non-anginal,155.0,175.0,1,st-t abnormality,160.0,0,1.5,unknown,fixed defect,0,0,45-54,95.8,desirable,stage 2,1,0,3,1
+58,Male,VA Long Beach,non-anginal,150.0,219.0,0,st-t abnormality,118.0,1,0.0,unknown,unknown,1,0,55-64,72.8,borderline,stage 2,0,0,3,2
+75,Male,VA Long Beach,asymptomatic,160.0,310.0,1,normal,112.0,1,2.0,downsloping,reversible defect,0,0,65+,77.2,high,stage 2,1,1,5,3
+64,Male,VA Long Beach,asymptomatic,134.0,273.0,0,normal,102.0,1,4.0,downsloping,unknown,1,0,55-64,65.4,high,stage 1,1,1,3,3
+59,Male,VA Long Beach,asymptomatic,140.0,274.0,0,normal,154.0,1,2.0,flat,unknown,0,0,55-64,95.7,high,stage 2,1,1,4,2
+57,Male,VA Long Beach,asymptomatic,144.0,270.0,1,st-t abnormality,160.0,1,2.0,flat,unknown,1,0,55-64,98.2,high,stage 2,1,1,5,2
+41,Male,VA Long Beach,asymptomatic,150.0,171.0,0,normal,128.0,1,1.5,flat,unknown,0,0,<45,71.5,desirable,stage 2,1,1,2,3
+71,Male,VA Long Beach,asymptomatic,130.0,221.0,0,st-t abnormality,115.0,1,0.0,unknown,unknown,1,0,65+,77.2,borderline,stage 1,0,1,2,2
+38,Male,VA Long Beach,asymptomatic,110.0,289.0,0,normal,105.0,1,1.5,downsloping,unknown,1,0,<45,57.7,high,normal,1,1,2,3
+55,Male,VA Long Beach,asymptomatic,158.0,217.0,0,normal,110.0,1,2.5,flat,unknown,1,0,55-64,66.7,borderline,stage 2,1,1,3,3
+56,Male,VA Long Beach,asymptomatic,128.0,223.0,0,st-t abnormality,119.0,1,2.0,downsloping,unknown,1,0,55-64,72.6,borderline,elevated,1,1,2,3
+64,Male,VA Long Beach,asymptomatic,150.0,193.0,0,st-t abnormality,135.0,1,0.5,flat,unknown,1,0,55-64,86.5,desirable,stage 2,1,1,3,2
+72,Male,VA Long Beach,asymptomatic,160.0,229.0,1,lv hypertrophy,130.0,0,1.5,unknown,unknown,1,1,65+,87.8,unknown,stage 2,1,1,4,1
+62,Male,VA Long Beach,asymptomatic,130.0,170.0,0,st-t abnormality,120.0,1,3.0,unknown,unknown,1,0,55-64,75.9,desirable,stage 1,1,1,2,3
+57,Male,VA Long Beach,asymptomatic,156.0,173.0,0,lv hypertrophy,119.0,1,3.0,downsloping,unknown,1,0,55-64,73.0,desirable,stage 2,1,1,3,3
+48,Male,VA Long Beach,asymptomatic,140.0,229.0,0,normal,159.0,1,1.5,upsloping,unknown,1,1,45-54,92.4,unknown,stage 2,1,1,2,2
+69,Male,VA Long Beach,asymptomatic,122.0,216.0,1,lv hypertrophy,84.0,1,0.0,unknown,reversible defect,1,0,65+,55.6,borderline,elevated,0,1,3,2
+57,Male,VA Long Beach,atypical angina,180.0,285.0,1,st-t abnormality,120.0,0,0.8,unknown,unknown,1,0,55-64,73.6,high,stage 2,1,0,5,2
+53,Male,VA Long Beach,asymptomatic,124.0,243.0,0,normal,122.0,1,2.0,flat,reversible defect,1,0,45-54,73.1,high,elevated,1,1,2,3
+37,Male,VA Long Beach,non-anginal,118.0,240.0,0,lv hypertrophy,165.0,0,1.0,flat,normal,0,0,<45,90.2,high,normal,1,0,2,1
+67,Male,VA Long Beach,asymptomatic,140.0,219.0,0,st-t abnormality,122.0,1,2.0,flat,reversible defect,1,0,65+,79.7,borderline,stage 2,1,1,3,3
+74,Male,VA Long Beach,non-anginal,140.0,237.0,1,normal,94.0,0,0.0,unknown,unknown,1,0,65+,64.4,borderline,stage 2,0,0,4,1
+58,Male,VA Long Beach,asymptomatic,100.0,213.0,0,st-t abnormality,110.0,0,0.0,unknown,unknown,0,0,55-64,67.9,borderline,normal,0,1,2,1
+61,Male,VA Long Beach,asymptomatic,190.0,287.0,1,lv hypertrophy,150.0,1,2.0,downsloping,unknown,1,0,55-64,94.3,high,stage 2,1,1,5,2
+64,Male,VA Long Beach,asymptomatic,130.0,258.0,1,lv hypertrophy,130.0,0,0.0,unknown,fixed defect,1,0,55-64,83.3,high,stage 1,0,1,4,1
+58,Male,VA Long Beach,asymptomatic,160.0,256.0,1,lv hypertrophy,113.0,1,1.0,upsloping,unknown,1,0,55-64,69.8,high,stage 2,1,1,5,3
+60,Male,VA Long Beach,asymptomatic,130.0,186.0,1,lv hypertrophy,140.0,1,0.5,flat,unknown,1,0,55-64,87.5,desirable,stage 1,1,1,3,2
+57,Male,VA Long Beach,asymptomatic,122.0,264.0,0,lv hypertrophy,100.0,0,0.0,unknown,unknown,1,0,55-64,61.3,high,elevated,0,1,3,1
+55,Male,VA Long Beach,asymptomatic,120.0,226.0,0,lv hypertrophy,127.0,1,1.7,downsloping,reversible defect,1,0,55-64,77.0,borderline,elevated,1,1,2,3
+56,Male,VA Long Beach,asymptomatic,130.0,203.0,1,normal,98.0,0,1.5,flat,reversible defect,1,0,55-64,59.8,borderline,stage 1,1,1,3,2
+57,Male,VA Long Beach,asymptomatic,130.0,207.0,0,st-t abnormality,96.0,1,1.0,flat,unknown,0,0,55-64,58.9,borderline,stage 1,1,1,2,3
+61,Male,VA Long Beach,non-anginal,120.0,337.0,0,normal,98.0,1,0.0,unknown,unknown,1,0,55-64,61.6,high,elevated,0,0,3,2
+74,Male,VA Long Beach,asymptomatic,155.0,310.0,0,normal,112.0,1,1.5,downsloping,unknown,1,0,65+,76.7,high,stage 2,1,1,4,3
+68,Male,VA Long Beach,non-anginal,134.0,254.0,1,normal,151.0,1,0.0,unknown,normal,0,0,65+,99.3,high,stage 1,0,0,4,1
+51,Female,VA Long Beach,asymptomatic,114.0,258.0,1,lv hypertrophy,96.0,0,1.0,upsloping,unknown,0,0,45-54,56.8,high,normal,1,1,2,2
+62,Male,VA Long Beach,asymptomatic,160.0,254.0,1,st-t abnormality,108.0,1,3.0,flat,unknown,1,0,55-64,68.4,high,stage 2,1,1,5,3
+53,Male,VA Long Beach,asymptomatic,144.0,300.0,1,st-t abnormality,128.0,1,1.5,flat,unknown,1,0,45-54,76.6,high,stage 2,1,1,4,3
+62,Male,VA Long Beach,asymptomatic,158.0,170.0,0,st-t abnormality,138.0,1,0.0,unknown,unknown,1,0,55-64,87.3,desirable,stage 2,0,1,3,1
+46,Male,VA Long Beach,asymptomatic,134.0,310.0,0,normal,126.0,0,0.0,unknown,normal,1,0,45-54,72.4,high,stage 1,0,1,2,1
+54,Female,VA Long Beach,asymptomatic,127.0,333.0,1,st-t abnormality,154.0,0,0.0,unknown,unknown,1,0,45-54,92.8,high,elevated,0,1,2,0
+55,Male,VA Long Beach,asymptomatic,122.0,223.0,1,st-t abnormality,100.0,0,0.0,unknown,fixed defect,1,0,55-64,60.6,borderline,elevated,0,1,3,1
+62,Male,VA Long Beach,atypical angina,120.0,254.0,0,lv hypertrophy,93.0,1,0.0,unknown,unknown,1,0,55-64,58.9,high,elevated,0,0,3,2
